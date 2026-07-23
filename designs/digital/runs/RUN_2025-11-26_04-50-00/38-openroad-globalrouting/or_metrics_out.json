@@ -1,0 +1,22 @@
+{
+	"antenna__violating__nets": 0,
+	"antenna__violating__pins": 0,
+	"design__io": 6,
+	"design__die__area": 3119.04,
+	"design__core__area": 1506.44,
+	"design__instance__count": 73,
+	"design__instance__area": 972.182,
+	"design__instance__count__stdcell": 73,
+	"design__instance__area__stdcell": 972.182,
+	"design__instance__count__macros": 0,
+	"design__instance__area__macros": 0,
+	"design__instance__utilization": 0.645349,
+	"design__instance__utilization__stdcell": 0.645349,
+	"design__instance__count__class:fill_cell": 28,
+	"design__instance__count__class:tap_cell": 16,
+	"design__instance__count__class:clock_buffer": 4,
+	"design__instance__count__class:timing_repair_buffer": 29,
+	"design__instance__count__class:sequential_cell": 24,
+	"flow__warnings__count": 0,
+	"flow__errors__count": 0
+}

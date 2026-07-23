@@ -1,0 +1,128 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/33-openroad-detailedplacement/bVITERBI_322.odb'…
+Reading design constraints file at '/usr/local/lib/python3.12/dist-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clock…
+[INFO] Setting output delay to: 2.0
+[INFO] Setting input delay to: 2.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
+[INFO] Setting RC values…
+[INFO] Configuring cts characterization…
+[INFO] Performing clock tree synthesis…
+[INFO] Looking for the following net(s): clock
+[INFO] Running Clock Tree Synthesis…
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_2
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_8.
+[INFO CTS-0007] Net "clock" found for clock "clock".
+[INFO CTS-0010]  Clock net "clock" has 340 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 3 buffer(s) types.
+[INFO CTS-0200] 0 placement blockages have been identified.
+[INFO CTS-0201] 0 placed hard macros will be treated like blockages.
+[INFO CTS-0027] Generating H-Tree topology for net clock.
+[INFO CTS-0028]  Total number of sinks: 340.
+[INFO CTS-0029]  Sinks will be clustered in groups of up to 25 and with maximum cluster diameter of 50.0 um.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0204] A clustering solution was found from clustering size of 25 and clustering diameter of 50.
+[INFO CTS-0205] Better solution may be possible if either -sink_clustering_size, -sink_clustering_max_diameter, or both options are omitted to enable automatic clustering.
+[INFO CTS-0019]  Total number of sinks after clustering: 51.
+[INFO CTS-0024]  Normalized sink region: [(0.905662, 1.70147), (18.949, 18.3409)].
+[INFO CTS-0025]     Width:  18.0433.
+[INFO CTS-0026]     Height: 16.6394.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 26
+    Sub-region size: 9.0217 X 16.6394
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 13
+    Sub-region size: 9.0217 X 8.3197
+[INFO CTS-0034]     Segment length (rounded): 4.
+[INFO CTS-0032]  Stop criterion found. Max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 51.
+[INFO CTS-0018]     Created 55 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 2.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 55 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 3:1, 4:4, 5:12, 6:10, 7:5, 8:7, 9:6, 10:3, 11:2, 12:1, 13:1, 14:1, 15:1..
+[INFO CTS-0017]     Max level of the clock tree: 2.
+[INFO CTS-0098] Clock net "clock"
+[INFO CTS-0099]  Sinks 389
+[INFO CTS-0100]  Leaf buffers 50
+[INFO CTS-0101]  Average sink wire length 435.19 um
+[INFO CTS-0102]  Path depth 2 - 3
+[INFO CTS-0207]  Leaf load cells 49
+[INFO] Repairing long wires on clock nets…
+[INFO RSZ-0058] Using max wire length 6335um.
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               192     720.69
+  Tap cell                                980    1226.18
+  Buffer                                    4      15.01
+  Clock buffer                             61     889.60
+  Timing Repair Buffer                    246    1488.93
+  Inverter                                429    1610.29
+  Clock inverter                           43     461.69
+  Sequential cell                         340    8638.28
+  Multi-Input combinational cell         1724   14032.21
+  Total                                  4019   29082.89
+Writing OpenROAD database to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/34-openroad-cts/bVITERBI_322.odb'…
+Writing netlist to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/34-openroad-cts/bVITERBI_322.nl.v'…
+Writing powered netlist to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/34-openroad-cts/bVITERBI_322.pnl.v'…
+Writing layout to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/34-openroad-cts/bVITERBI_322.def'…
+Writing timing constraints to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/34-openroad-cts/bVITERBI_322.sdc'…
+[INFO] Legalizing…
+Placement Analysis
+---------------------------------
+total displacement        658.5 u
+average displacement        0.2 u
+max displacement            8.7 u
+original HPWL           71493.2 u
+legalized HPWL          73637.2 u
+delta HPWL                    3 %
+
+[INFO DPL-0020] Mirrored 1111 instances
+[INFO DPL-0021] HPWL before           73637.2 u
+[INFO DPL-0022] HPWL after            71888.1 u
+[INFO DPL-0023] HPWL delta               -2.4 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               192     720.69
+  Tap cell                                980    1226.18
+  Buffer                                    4      15.01
+  Clock buffer                             61     889.60
+  Timing Repair Buffer                    246    1488.93
+  Inverter                                429    1610.29
+  Clock inverter                           43     461.69
+  Sequential cell                         340    8638.28
+  Multi-Input combinational cell         1724   14032.21
+  Total                                  4019   29082.89
+Writing OpenROAD database to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/34-openroad-cts/bVITERBI_322.odb'…
+Writing netlist to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/34-openroad-cts/bVITERBI_322.nl.v'…
+Writing powered netlist to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/34-openroad-cts/bVITERBI_322.pnl.v'…
+Writing layout to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/34-openroad-cts/bVITERBI_322.def'…
+Writing timing constraints to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/34-openroad-cts/bVITERBI_322.sdc'…
+%OL_CREATE_REPORT cts.rpt
+[INFO CTS-0003] Total number of Clock Roots: 1.
+[INFO CTS-0004] Total number of Buffers Inserted: 55.
+[INFO CTS-0005] Total number of Clock Subnets: 55.
+[INFO CTS-0006] Total number of Sinks: 340.
+%OL_END_REPORT

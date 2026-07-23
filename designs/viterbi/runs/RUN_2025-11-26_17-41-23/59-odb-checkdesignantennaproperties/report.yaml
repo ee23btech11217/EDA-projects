@@ -1,0 +1,5 @@
+- cell: bVITERBI_322
+  inout: []
+  input: []
+  output:
+  - sync_error

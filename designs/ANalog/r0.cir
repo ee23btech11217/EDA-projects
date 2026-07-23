@@ -1,0 +1,35 @@
+* title NMOS Id - Vgs and gm - Vgs
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+
+.param L=0.4u W=1u
+Vdd vdd 0 1.2
+
+Vgs ng 0 0
+Vds nd 0 0.6
+xn nd ng 0 0 sg13_lv_nmos w={W} l={L}
+
+.control
+dc Vgs 0 1.2 0.01
+let ids = -I(Vds)
+let gm = deriv(ids)
+let slope = deriv(gm)
+
+print ids[25]
+print gm[25]
+print slope[25]
+
+hardcopy nmos_short_id.png ids vs v(ng)
+hardcopy nmos_short_gm.png gm vs v(ng)
+wrdata data.csv v(ng) gm
+
+alter Vgs = 0.4
+dc Vds 0 1.2 0.01
+let ids_vds = -I(Vds)
+let rds = 1/deriv(ids_vds)
+print rds[75]
+
+hardcopy nmos_short_gds.png rds vs v(nd)
+
+.endc
+.end
+

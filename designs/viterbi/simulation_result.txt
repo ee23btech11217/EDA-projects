@@ -1,0 +1,25 @@
+------------------------------------------------
+ Starting Simulation (Timing: *3 then *14)
+------------------------------------------------
+Time 1740 | OK    | RxIdx: 0 | Sent: 00 | Recv: 00
+Time 2260 | OK    | RxIdx: 1 | Sent: 01 | Recv: 01
+Time 2780 | OK    | RxIdx: 2 | Sent: 01 | Recv: 01
+Time 3300 | OK    | RxIdx: 3 | Sent: 11 | Recv: 11
+Time 3820 | OK    | RxIdx: 4 | Sent: 01 | Recv: 01
+Time 4340 | OK    | RxIdx: 5 | Sent: 01 | Recv: 01
+Time 4860 | OK    | RxIdx: 6 | Sent: 01 | Recv: 01
+Time 5380 | OK    | RxIdx: 7 | Sent: 10 | Recv: 10
+Time 5900 | OK    | RxIdx: 8 | Sent: 01 | Recv: 01
+Time 6420 | OK    | RxIdx: 9 | Sent: 01 | Recv: 01
+Time 6940 | OK    | RxIdx: 10 | Sent: 10 | Recv: 10
+Time 7460 | OK    | RxIdx: 11 | Sent: 01 | Recv: 01
+Time 7980 | OK    | RxIdx: 12 | Sent: 01 | Recv: 01
+Time 8380 | OK    | RxIdx: 13 | Sent: 00 | Recv: 00
+Time 8780 | OK    | RxIdx: 14 | Sent: 01 | Recv: 01
+Time 9180 | OK    | RxIdx: 15 | Sent: 10 | Recv: 10
+Time 9580 | OK    | RxIdx: 16 | Sent: 01 | Recv: 01
+Time 9980 | OK    | RxIdx: 17 | Sent: 10 | Recv: 10
+Time 10380 | OK    | RxIdx: 18 | Sent: 01 | Recv: 01
+Time 10780 | OK    | RxIdx: 19 | Sent: 11 | Recv: 11
+Time 11180 | OK    | RxIdx: 20 | Sent: 10 | Recv: 10
+Time 11580 | ERROR | RxIdx: 21 | Sent: 11 | Recv: 10

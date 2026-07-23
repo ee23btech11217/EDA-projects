@@ -1,0 +1,1071 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.57 (git sha1 3aca86049, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)
+
+1. Executing Verilog-2005 frontend: /foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/tmp/48bd071e4ec7429c9af202bfdab0aed2.bb.v
+Parsing SystemVerilog input from `/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/tmp/48bd071e4ec7429c9af202bfdab0aed2.bb.v' to AST representation.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_20_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_40_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_60_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_80_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a222oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__conb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__diode_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd1_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s2s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s4s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s6s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fah_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcin_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcon_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_bleeder_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputisolatch_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__macro_sparecell'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probe_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probec_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvpwrvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_4'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /foss/designs/viterbi/ENCODER_322.v
+Parsing SystemVerilog input from `/foss/designs/viterbi/ENCODER_322.v' to AST representation.
+Storing AST representation for module `$abstract\ENCODER_322'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /foss/designs/viterbi/bACSU_322.v
+Parsing SystemVerilog input from `/foss/designs/viterbi/bACSU_322.v' to AST representation.
+Storing AST representation for module `$abstract\bACSU_322'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /foss/designs/viterbi/bACS_322.v
+Parsing SystemVerilog input from `/foss/designs/viterbi/bACS_322.v' to AST representation.
+Storing AST representation for module `$abstract\bACS_322'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /foss/designs/viterbi/bBMU_322.v
+Parsing SystemVerilog input from `/foss/designs/viterbi/bBMU_322.v' to AST representation.
+Warning: Encountered `full_case' comment! Such legacy hot comments are supported by Yosys, but are not part of any formal language specification. Using the Verilog `full_case' attribute or the SystemVerilog `unique' or `unique0' keywords is recommended!
+Warning: Encountered `parallel_case' comment! Such legacy hot comments are supported by Yosys, but are not part of any formal language specification. Using the Verilog `parallel_case' attribute or the SystemVerilog `unique' or `priority' keywords is recommended!
+Storing AST representation for module `$abstract\bBMU_322'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /foss/designs/viterbi/bCONTROL_322.v
+Parsing SystemVerilog input from `/foss/designs/viterbi/bCONTROL_322.v' to AST representation.
+Storing AST representation for module `$abstract\bCONTROL_322'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /foss/designs/viterbi/bSYNCERR_322.v
+Parsing SystemVerilog input from `/foss/designs/viterbi/bSYNCERR_322.v' to AST representation.
+Storing AST representation for module `$abstract\bSYNCERR_322'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /foss/designs/viterbi/bTBDECISION_322.v
+Parsing SystemVerilog input from `/foss/designs/viterbi/bTBDECISION_322.v' to AST representation.
+Storing AST representation for module `$abstract\bTBDECISION_322'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /foss/designs/viterbi/bVITERBI_322.v
+Parsing SystemVerilog input from `/foss/designs/viterbi/bVITERBI_322.v' to AST representation.
+Storing AST representation for module `$abstract\bVITERBI_322'.
+Successfully finished Verilog frontend.
+
+10. Executing HIERARCHY pass (managing design hierarchy).
+
+11. Executing AST frontend in derive mode using pre-parsed AST for module `\bVITERBI_322'.
+Generating RTLIL representation for module `\bVITERBI_322'.
+
+11.1. Analyzing design hierarchy..
+Top module:  \bVITERBI_322
+
+11.2. Executing AST frontend in derive mode using pre-parsed AST for module `\bCONTROL_322'.
+Generating RTLIL representation for module `\bCONTROL_322'.
+
+11.3. Executing AST frontend in derive mode using pre-parsed AST for module `\bACSU_322'.
+Generating RTLIL representation for module `\bACSU_322'.
+
+11.4. Executing AST frontend in derive mode using pre-parsed AST for module `\bBMU_322'.
+Generating RTLIL representation for module `\bBMU_322'.
+
+11.5. Analyzing design hierarchy..
+Top module:  \bVITERBI_322
+Used module:     \bCONTROL_322
+Used module:     \bACSU_322
+Used module:     \bBMU_322
+
+11.6. Executing AST frontend in derive mode using pre-parsed AST for module `\bACS_322'.
+Generating RTLIL representation for module `\bACS_322'.
+Note: Assuming pure combinatorial block at /foss/designs/viterbi/bACS_322.v:109.1-131.7 in
+compliance with IEC 62142(E):2005 / IEEE Std. 1364.1(E):2002. Recommending
+use of @* instead of @(...) for better match of synthesis and simulation.
+Note: Assuming pure combinatorial block at /foss/designs/viterbi/bACS_322.v:135.1-147.7 in
+compliance with IEC 62142(E):2005 / IEEE Std. 1364.1(E):2002. Recommending
+use of @* instead of @(...) for better match of synthesis and simulation.
+
+11.7. Executing AST frontend in derive mode using pre-parsed AST for module `\bSYNCERR_322'.
+Generating RTLIL representation for module `\bSYNCERR_322'.
+
+11.8. Executing AST frontend in derive mode using pre-parsed AST for module `\bTBDECISION_322'.
+Generating RTLIL representation for module `\bTBDECISION_322'.
+Note: Assuming pure combinatorial block at /foss/designs/viterbi/bTBDECISION_322.v:41.1-77.6 in
+compliance with IEC 62142(E):2005 / IEEE Std. 1364.1(E):2002. Recommending
+use of @* instead of @(...) for better match of synthesis and simulation.
+Note: Assuming pure combinatorial block at /foss/designs/viterbi/bTBDECISION_322.v:80.1-98.6 in
+compliance with IEC 62142(E):2005 / IEEE Std. 1364.1(E):2002. Recommending
+use of @* instead of @(...) for better match of synthesis and simulation.
+
+11.9. Analyzing design hierarchy..
+Top module:  \bVITERBI_322
+Used module:     \bCONTROL_322
+Used module:         \bSYNCERR_322
+Used module:         \bTBDECISION_322
+Used module:     \bACSU_322
+Used module:         \bACS_322
+Used module:     \bBMU_322
+
+11.10. Analyzing design hierarchy..
+Top module:  \bVITERBI_322
+Used module:     \bCONTROL_322
+Used module:         \bSYNCERR_322
+Used module:         \bTBDECISION_322
+Used module:     \bACSU_322
+Used module:         \bACS_322
+Used module:     \bBMU_322
+Removing unused module `$abstract\bVITERBI_322'.
+Removing unused module `$abstract\bTBDECISION_322'.
+Removing unused module `$abstract\bSYNCERR_322'.
+Removing unused module `$abstract\bCONTROL_322'.
+Removing unused module `$abstract\bBMU_322'.
+Removing unused module `$abstract\bACS_322'.
+Removing unused module `$abstract\bACSU_322'.
+Removing unused module `$abstract\ENCODER_322'.
+Removed 8 unused modules.
+Renaming module bVITERBI_322 to bVITERBI_322.
+
+12. Executing PROC pass (convert processes to netlists).
+
+12.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+12.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/foss/designs/viterbi/bACS_322.v:135$327 in module bACS_322.
+Marked 2 switch rules as full_case in process $proc$/foss/designs/viterbi/bACS_322.v:109$324 in module bACS_322.
+Marked 2 switch rules as full_case in process $proc$/foss/designs/viterbi/bACS_322.v:94$320 in module bACS_322.
+Marked 2 switch rules as full_case in process $proc$/foss/designs/viterbi/bACS_322.v:80$316 in module bACS_322.
+Marked 2 switch rules as full_case in process $proc$/foss/designs/viterbi/bACS_322.v:67$312 in module bACS_322.
+Marked 2 switch rules as full_case in process $proc$/foss/designs/viterbi/bACS_322.v:53$308 in module bACS_322.
+Removed 1 dead cases from process $proc$/foss/designs/viterbi/bBMU_322.v:93$307 in module bBMU_322.
+Marked 1 switch rules as full_case in process $proc$/foss/designs/viterbi/bBMU_322.v:93$307 in module bBMU_322.
+Marked 6 switch rules as full_case in process $proc$/foss/designs/viterbi/bCONTROL_322.v:201$295 in module bCONTROL_322.
+Marked 3 switch rules as full_case in process $proc$/foss/designs/viterbi/bCONTROL_322.v:174$277 in module bCONTROL_322.
+Marked 1 switch rules as full_case in process $proc$/foss/designs/viterbi/bCONTROL_322.v:155$276 in module bCONTROL_322.
+Marked 3 switch rules as full_case in process $proc$/foss/designs/viterbi/bCONTROL_322.v:123$51 in module bCONTROL_322.
+Marked 2 switch rules as full_case in process $proc$/foss/designs/viterbi/bSYNCERR_322.v:23$329 in module bSYNCERR_322.
+Marked 7 switch rules as full_case in process $proc$/foss/designs/viterbi/bTBDECISION_322.v:80$342 in module bTBDECISION_322.
+Marked 7 switch rules as full_case in process $proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334 in module bTBDECISION_322.
+Removed a total of 1 dead cases.
+
+12.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 62 assignments to connections.
+
+12.4. Executing PROC_INIT pass (extract init attributes).
+
+12.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \reset in `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:94$320'.
+Found async reset \reset in `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:80$316'.
+Found async reset \reset in `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:67$312'.
+Found async reset \reset in `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:53$308'.
+Found async reset \reset in `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+Found async reset \reset in `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+Found async reset \reset in `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:174$277'.
+Found async reset \reset in `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+Found async reset \reset in `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+Found async reset \reset in `\bSYNCERR_322.$proc$/foss/designs/viterbi/bSYNCERR_322.v:23$329'.
+
+12.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 1 switch.
+<suppressed ~41 debug messages>
+
+12.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:135$327'.
+     1/2: $1\acs_Bx_out[1:0]
+     2/2: $1\acs_ppm_out[3:0]
+Creating decoders for process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+     1/4: $1\acs_Bx_cd[1:0]
+     2/4: $1\acs_ppm_cd[3:0]
+     3/4: $1\acs_Bx_ab[1:0]
+     4/4: $1\acs_ppm_ab[3:0]
+Creating decoders for process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:94$320'.
+     1/1: $0\sumd[3:0]
+Creating decoders for process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:80$316'.
+     1/1: $0\sumc[3:0]
+Creating decoders for process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:67$312'.
+     1/1: $0\sumb[3:0]
+Creating decoders for process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:53$308'.
+     1/1: $0\suma[3:0]
+Creating decoders for process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+     1/32: $0\HD32[1:0]
+     2/32: $0\HD30[1:0]
+     3/32: $0\HD29[1:0]
+     4/32: $0\HD28[1:0]
+     5/32: $0\HD27[1:0]
+     6/32: $0\HD26[1:0]
+     7/32: $0\HD25[1:0]
+     8/32: $0\HD24[1:0]
+     9/32: $0\HD23[1:0]
+    10/32: $0\HD22[1:0]
+    11/32: $0\HD21[1:0]
+    12/32: $0\HD20[1:0]
+    13/32: $0\HD19[1:0]
+    14/32: $0\HD18[1:0]
+    15/32: $0\HD17[1:0]
+    16/32: $0\HD16[1:0]
+    17/32: $0\HD15[1:0]
+    18/32: $0\HD14[1:0]
+    19/32: $0\HD13[1:0]
+    20/32: $0\HD12[1:0]
+    21/32: $0\HD11[1:0]
+    22/32: $0\HD10[1:0]
+    23/32: $0\HD9[1:0]
+    24/32: $0\HD8[1:0]
+    25/32: $0\HD7[1:0]
+    26/32: $0\HD6[1:0]
+    27/32: $0\HD5[1:0]
+    28/32: $0\HD4[1:0]
+    29/32: $0\HD3[1:0]
+    30/32: $0\HD2[1:0]
+    31/32: $0\HD1[1:0]
+    32/32: $0\HD31[1:0]
+Creating decoders for process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+     1/9: $0\NEXT_STATE[6:0]
+     2/9: $0\te[0:0]
+     3/9: $0\we[0:0]
+     4/9: $0\trace_ptr[3:0]
+     5/9: $0\write_ptr[3:0]
+     6/9: $0\symbol_count[8:0]
+     7/9: $0\ae[0:0]
+     8/9: $0\le[0:0]
+     9/9: $0\oe[0:0]
+Creating decoders for process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:174$277'.
+     1/1: $0\tb_reg[2:0]
+Creating decoders for process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+     1/8: $0\A7[3:0]
+     2/8: $0\A6[3:0]
+     3/8: $0\A5[3:0]
+     4/8: $0\A0[3:0]
+     5/8: $0\A4[3:0]
+     6/8: $0\A3[3:0]
+     7/8: $0\A2[3:0]
+     8/8: $0\A1[3:0]
+Creating decoders for process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+     1/80: $3$lookahead\P7_1$50[9:0]$275
+     2/80: $3$lookahead\P7_0$42[9:0]$267
+     3/80: $3$lookahead\P6_1$49[9:0]$274
+     4/80: $3$lookahead\P6_0$41[9:0]$266
+     5/80: $3$lookahead\P5_1$48[9:0]$273
+     6/80: $3$lookahead\P5_0$40[9:0]$265
+     7/80: $3$lookahead\P4_1$47[9:0]$272
+     8/80: $3$lookahead\P4_0$39[9:0]$264
+     9/80: $3$lookahead\P3_1$46[9:0]$271
+    10/80: $3$lookahead\P3_0$38[9:0]$263
+    11/80: $3$lookahead\P2_1$45[9:0]$270
+    12/80: $3$lookahead\P2_0$37[9:0]$262
+    13/80: $3$lookahead\P1_1$44[9:0]$269
+    14/80: $3$lookahead\P1_0$36[9:0]$261
+    15/80: $3$lookahead\P0_1$43[9:0]$268
+    16/80: $3$lookahead\P0_0$35[9:0]$260
+    17/80: $2$lookahead\P7_1$50[9:0]$147
+    18/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$16[3:0]$131
+    19/80: $2$lookahead\P6_1$49[9:0]$146
+    20/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$15[3:0]$130
+    21/80: $2$lookahead\P5_1$48[9:0]$145
+    22/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$14[3:0]$129
+    23/80: $2$lookahead\P4_1$47[9:0]$144
+    24/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$13[3:0]$128
+    25/80: $2$lookahead\P3_1$46[9:0]$143
+    26/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$12[3:0]$127
+    27/80: $2$lookahead\P2_1$45[9:0]$142
+    28/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$11[3:0]$126
+    29/80: $2$lookahead\P1_1$44[9:0]$141
+    30/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$10[3:0]$125
+    31/80: $2$lookahead\P0_1$43[9:0]$140
+    32/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$9[3:0]$124
+    33/80: $2$lookahead\P7_0$42[9:0]$139
+    34/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$8[3:0]$123
+    35/80: $2$lookahead\P6_0$41[9:0]$138
+    36/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$7[3:0]$122
+    37/80: $2$lookahead\P5_0$40[9:0]$137
+    38/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$6[3:0]$121
+    39/80: $2$lookahead\P4_0$39[9:0]$136
+    40/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$5[3:0]$120
+    41/80: $2$lookahead\P3_0$38[9:0]$135
+    42/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$4[3:0]$119
+    43/80: $2$lookahead\P2_0$37[9:0]$134
+    44/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$3[3:0]$118
+    45/80: $2$lookahead\P1_0$36[9:0]$133
+    46/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$2[3:0]$117
+    47/80: $2$lookahead\P0_0$35[9:0]$132
+    48/80: $2$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$1[3:0]$116
+    49/80: $1$lookahead\P7_1$50[9:0]$115
+    50/80: $1$lookahead\P6_1$49[9:0]$114
+    51/80: $1$lookahead\P5_1$48[9:0]$113
+    52/80: $1$lookahead\P4_1$47[9:0]$112
+    53/80: $1$lookahead\P3_1$46[9:0]$111
+    54/80: $1$lookahead\P2_1$45[9:0]$110
+    55/80: $1$lookahead\P1_1$44[9:0]$109
+    56/80: $1$lookahead\P0_1$43[9:0]$108
+    57/80: $1$lookahead\P7_0$42[9:0]$107
+    58/80: $1$lookahead\P6_0$41[9:0]$106
+    59/80: $1$lookahead\P5_0$40[9:0]$105
+    60/80: $1$lookahead\P4_0$39[9:0]$104
+    61/80: $1$lookahead\P3_0$38[9:0]$103
+    62/80: $1$lookahead\P2_0$37[9:0]$102
+    63/80: $1$lookahead\P1_0$36[9:0]$101
+    64/80: $1$lookahead\P0_0$35[9:0]$100
+    65/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$16[3:0]$99
+    66/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$15[3:0]$98
+    67/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$14[3:0]$97
+    68/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$13[3:0]$96
+    69/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$12[3:0]$95
+    70/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$11[3:0]$94
+    71/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$10[3:0]$93
+    72/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$9[3:0]$92
+    73/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$8[3:0]$91
+    74/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$7[3:0]$90
+    75/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$6[3:0]$89
+    76/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$5[3:0]$88
+    77/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$4[3:0]$87
+    78/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$3[3:0]$86
+    79/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$2[3:0]$85
+    80/80: $1$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$1[3:0]$84
+Creating decoders for process `\bSYNCERR_322.$proc$/foss/designs/viterbi/bSYNCERR_322.v:23$329'.
+     1/1: $0\error[0:0]
+Creating decoders for process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:80$342'.
+     1/7: $7\best_state[2:0]
+     2/7: $6\best_state[2:0]
+     3/7: $5\best_state[2:0]
+     4/7: $4\best_state[2:0]
+     5/7: $3\best_state[2:0]
+     6/7: $2\best_state[2:0]
+     7/7: $1\best_state[2:0]
+Creating decoders for process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+     1/7: $1\min_metric[3:0]
+     2/7: $1\min_4567[3:0]
+     3/7: $1\min_0123[3:0]
+     4/7: $1\min_67[3:0]
+     5/7: $1\min_45[3:0]
+     6/7: $1\min_23[3:0]
+     7/7: $1\min_01[3:0]
+
+12.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\bACS_322.\acs_ppm_out' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:135$327'.
+No latch inferred for signal `\bACS_322.\acs_Bx_out' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:135$327'.
+No latch inferred for signal `\bACS_322.\acs_ppm_ab' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+No latch inferred for signal `\bACS_322.\acs_ppm_cd' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+No latch inferred for signal `\bACS_322.\acs_Bx_ab' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+No latch inferred for signal `\bACS_322.\acs_Bx_cd' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+No latch inferred for signal `\bTBDECISION_322.\best_state' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:80$342'.
+No latch inferred for signal `\bTBDECISION_322.\min_01' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_23' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_45' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_67' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_0123' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_4567' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_metric' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+
+12.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\bACS_322.\sumd' using process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:94$320'.
+  created $adff cell `$procdff$960' with positive edge clock and positive level reset.
+Creating register for signal `\bACS_322.\sumc' using process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:80$316'.
+  created $adff cell `$procdff$963' with positive edge clock and positive level reset.
+Creating register for signal `\bACS_322.\sumb' using process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:67$312'.
+  created $adff cell `$procdff$966' with positive edge clock and positive level reset.
+Creating register for signal `\bACS_322.\suma' using process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:53$308'.
+  created $adff cell `$procdff$969' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD1' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$972' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD2' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$975' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD3' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$978' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD4' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$981' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD5' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$984' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD6' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$987' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD7' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$990' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD8' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$993' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD9' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$996' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD10' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$999' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD11' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1002' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD12' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1005' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD13' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1008' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD14' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1011' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD15' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1014' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD16' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1017' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD17' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1020' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD18' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1023' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD19' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1026' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD20' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1029' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD21' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1032' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD22' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1035' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD23' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1038' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD24' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1041' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD25' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1044' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD26' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1047' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD27' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1050' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD28' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1053' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD29' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1056' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD30' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1059' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD31' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1062' with positive edge clock and positive level reset.
+Creating register for signal `\bBMU_322.\HD32' using process `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+  created $adff cell `$procdff$1065' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\oe' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+  created $adff cell `$procdff$1068' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\le' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+  created $adff cell `$procdff$1071' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\ae' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+  created $adff cell `$procdff$1074' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\symbol_count' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+  created $adff cell `$procdff$1077' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\write_ptr' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+  created $adff cell `$procdff$1080' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\trace_ptr' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+  created $adff cell `$procdff$1083' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\we' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+  created $adff cell `$procdff$1086' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\te' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+  created $adff cell `$procdff$1089' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\NEXT_STATE' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+  created $adff cell `$procdff$1092' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\tb_reg' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:174$277'.
+  created $adff cell `$procdff$1095' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\A1' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+  created $adff cell `$procdff$1098' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\A2' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+  created $adff cell `$procdff$1101' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\A3' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+  created $adff cell `$procdff$1104' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\A4' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+  created $adff cell `$procdff$1107' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\A0' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+  created $adff cell `$procdff$1110' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\A5' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+  created $adff cell `$procdff$1113' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\A6' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+  created $adff cell `$procdff$1116' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\A7' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+  created $adff cell `$procdff$1119' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P0_1' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1122' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P0_0' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1125' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P1_1' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1128' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P1_0' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1131' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P2_1' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1134' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P2_0' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1137' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P3_1' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1140' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P3_0' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1143' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P4_1' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1146' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P4_0' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1149' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P5_1' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1152' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P5_0' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1155' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P6_1' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1158' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P6_0' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1161' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P7_1' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1164' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.\P7_0' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1167' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$1' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1170' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$2' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1173' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$3' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1176' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:134$4' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1179' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$5' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1182' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$6' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1185' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$7' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1188' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:135$8' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1191' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$9' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1194' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$10' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1197' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$11' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1200' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:137$12' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1203' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$13' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1206' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$14' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1209' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$15' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1212' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$bitselwrite$pos$/foss/designs/viterbi/bCONTROL_322.v:138$16' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1215' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P0_0$35' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1218' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P1_0$36' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1221' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P2_0$37' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1224' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P3_0$38' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1227' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P4_0$39' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1230' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P5_0$40' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1233' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P6_0$41' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1236' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P7_0$42' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1239' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P0_1$43' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1242' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P1_1$44' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1245' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P2_1$45' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1248' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P3_1$46' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1251' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P4_1$47' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1254' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P5_1$48' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1257' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P6_1$49' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1260' with positive edge clock and positive level reset.
+Creating register for signal `\bCONTROL_322.$lookahead\P7_1$50' using process `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+  created $adff cell `$procdff$1263' with positive edge clock and positive level reset.
+Creating register for signal `\bSYNCERR_322.\error' using process `\bSYNCERR_322.$proc$/foss/designs/viterbi/bSYNCERR_322.v:23$329'.
+  created $adff cell `$procdff$1266' with positive edge clock and positive level reset.
+
+12.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+12.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:135$327'.
+Removing empty process `bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:135$327'.
+Found and cleaned up 2 empty switches in `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+Removing empty process `bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+Found and cleaned up 2 empty switches in `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:94$320'.
+Removing empty process `bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:94$320'.
+Found and cleaned up 2 empty switches in `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:80$316'.
+Removing empty process `bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:80$316'.
+Found and cleaned up 2 empty switches in `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:67$312'.
+Removing empty process `bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:67$312'.
+Found and cleaned up 2 empty switches in `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:53$308'.
+Removing empty process `bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:53$308'.
+Found and cleaned up 2 empty switches in `\bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+Removing empty process `bBMU_322.$proc$/foss/designs/viterbi/bBMU_322.v:93$307'.
+Found and cleaned up 8 empty switches in `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+Removing empty process `bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:201$295'.
+Found and cleaned up 3 empty switches in `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:174$277'.
+Removing empty process `bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:174$277'.
+Found and cleaned up 1 empty switch in `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+Removing empty process `bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:155$276'.
+Found and cleaned up 2 empty switches in `\bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+Removing empty process `bCONTROL_322.$proc$/foss/designs/viterbi/bCONTROL_322.v:123$51'.
+Found and cleaned up 1 empty switch in `\bSYNCERR_322.$proc$/foss/designs/viterbi/bSYNCERR_322.v:23$329'.
+Removing empty process `bSYNCERR_322.$proc$/foss/designs/viterbi/bSYNCERR_322.v:23$329'.
+Found and cleaned up 7 empty switches in `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:80$342'.
+Removing empty process `bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:80$342'.
+Found and cleaned up 7 empty switches in `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+Removing empty process `bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+Cleaned up 42 empty switches.
+
+12.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bVITERBI_322.
+Optimizing module bACS_322.
+<suppressed ~4 debug messages>
+Optimizing module bBMU_322.
+<suppressed ~32 debug messages>
+Optimizing module bACSU_322.
+Optimizing module bCONTROL_322.
+<suppressed ~67 debug messages>
+Optimizing module bSYNCERR_322.
+<suppressed ~1 debug messages>
+Optimizing module bTBDECISION_322.
+
+13. Executing FLATTEN pass (flatten design).
+Deleting now unused module bACS_322.
+Deleting now unused module bBMU_322.
+Deleting now unused module bACSU_322.
+Deleting now unused module bCONTROL_322.
+Deleting now unused module bSYNCERR_322.
+Deleting now unused module bTBDECISION_322.
+<suppressed ~13 debug messages>
+
+14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bVITERBI_322..
+Removed 63 unused cells and 1124 unused wires.
+<suppressed ~336 debug messages>

@@ -1,0 +1,48 @@
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.param L=0.4u W=10u Ccomp=1f Wp=10u Lp=0.13u
+
+Vdd vdd 0 1.2
+Vbias1 vbias1 0 0.3
+Vbias2 vbias2 0 0.3
+Vinp vinp 0 DC 0.6 AC 0.5 PULSE(0.6 0.605 100n 1n 1n 500n 1u)
+Vinn vinn 0 DC 0.6 AC 0.5 180 PULSE(0.62 0.595 100n 1n 1n 500n 1u)
+
+xpm1 outp outp vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+xpm2 outn outp vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+x1 outp vinp tail 0 sg13_lv_nmos w={W} l={L}
+x2 outn vinn tail 0 sg13_lv_nmos w={W} l={L}
+xtail tail vbias1 0 0 sg13_lv_nmos w={W} l={L}
+xsfp sf_out outn vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+xload sf_out vbias2 0 0 sg13_lv_nmos w={W} l={L}
+cc outn sf_out {Ccomp}
+cl sf_out 0 10p
+
+.control
+	op
+	print @n.xload.nsg13_lv_nmos[ids]
+	print @n.xsfp.nsg13_lv_pmos[ids]
+	print @n.xpm2.nsg13_lv_pmos[ids]
+	print @n.x2.nsg13_lv_nmos[ids]
+	print v(sf_out) v(outn) v(outp) v(tail)
+	let i_diff = @n.xsfp.nsg13_lv_pmos[ids] - @n.xload.nsg13_lv_nmos[ids]
+	print i_diff
+
+	echo "--- AC Analysis ---"
+	ac dec 100 1 1e9
+	plot db(v(sf_out))
+	plot (180/pi)*phase(v(sf_out))
+	meas ac dc_gain MAX vdb(sf_out)
+	meas ac ugb when vdb(sf_out)=0
+	meas ac pm_phase find vp(sf_out) when vdb(sf_out)=0
+	let pm = pm_phase * (180/pi)
+	print dc_gain ugb pm
+
+	echo "--- Transient Analysis ---"
+	tran 10n 2.2u
+	let dv_dt = deriv(v(sf_out))
+	plot v(vinp) v(vinn) v(sf_out)
+	plot dv_dt
+	meas tran SR_Rise MAX dv_dt
+	meas tran SR_Fall MIN dv_dt
+.endc
+.end

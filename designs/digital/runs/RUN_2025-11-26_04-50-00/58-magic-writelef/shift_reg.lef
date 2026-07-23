@@ -1,0 +1,82 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO shift_reg
+  CLASS BLOCK ;
+  FOREIGN shift_reg ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 50.745 BY 61.465 ;
+  PIN D_in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 40.840 4.000 41.440 ;
+    END
+  END D_in
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 24.340 10.640 25.940 49.200 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 21.040 10.640 22.640 49.200 ;
+    END
+  END VPWR
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 37.440 4.000 38.040 ;
+    END
+  END clk
+  PIN nreset
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.196500 ;
+    PORT
+      LAYER met3 ;
+        RECT 46.745 20.440 50.745 21.040 ;
+    END
+  END nreset
+  PIN sr_out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.445500 ;
+    PORT
+      LAYER met3 ;
+        RECT 46.745 37.440 50.745 38.040 ;
+    END
+  END sr_out
+  OBS
+      LAYER nwell ;
+        RECT 5.330 10.795 45.270 49.045 ;
+      LAYER li1 ;
+        RECT 5.520 10.795 45.080 49.045 ;
+      LAYER met1 ;
+        RECT 5.520 10.640 45.080 49.200 ;
+      LAYER met2 ;
+        RECT 6.990 10.695 43.610 49.145 ;
+      LAYER met3 ;
+        RECT 4.000 41.840 46.745 49.125 ;
+        RECT 4.400 40.440 46.745 41.840 ;
+        RECT 4.000 38.440 46.745 40.440 ;
+        RECT 4.400 37.040 46.345 38.440 ;
+        RECT 4.000 21.440 46.745 37.040 ;
+        RECT 4.000 20.040 46.345 21.440 ;
+        RECT 4.000 10.715 46.745 20.040 ;
+  END
+END shift_reg
+END LIBRARY
+

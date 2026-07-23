@@ -1,0 +1,52 @@
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.param L=0.4u W=10u Ccomp=1f Wp=10u Lp=0.13u
+.param Rbias_val=57.3k 
+
+Vdd vdd 0 1.2
+
+Rbias vdd nbias {Rbias_val}
+xbias nbias nbias 0 0 sg13_lv_nmos w={W} l={L}
+
+Vinp vinp 0 DC 0.6
+
+xpm1 outp outp vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+xpm2 outn outp vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+
+x1 outp sf_out tail 0 sg13_lv_nmos w={W} l={L}
+x2 outn vinp tail 0 sg13_lv_nmos w={W} l={L}
+xtail tail nbias 0 0 sg13_lv_nmos w={W} l={L}
+
+xsfp sf_out outn vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+xload sf_out nbias 0 0 sg13_lv_nmos w={W} l={L}
+
+cc outn sf_out {Ccomp}
+cl sf_out 0 10p
+
+.control
+    echo " "
+    echo "--- Step Response ---"
+    alter @vinp[pulse] = [ 0 1 100n 1n 1n 500n 1u ]
+    tran 5n 1.5u
+    plot v(vinp) v(sf_out) title 'Step Response'
+    
+    let dv_dt = deriv(v(sf_out))
+    meas tran SR_Rise MAX dv_dt
+    meas tran SR_Fall MIN dv_dt
+    print SR_Rise SR_Fall
+    
+    echo " "
+    echo "--- DC Sweep ---"
+    alter Vinp DC 0
+    dc Vinp 0 1.2 0.01
+    plot v(sf_out) vs v(vinp) title 'DC Transfer' ylabel 'Vout' xlabel 'Vin'
+    
+    echo " "
+    echo "--- Spectrum & THD ---"
+    alter @vinp[sin] = [ 0.6 0.1 1k 0 0 ]
+    tran 10u 10m
+    fourier 1k v(sf_out)
+    linearize
+    fft v(sf_out)
+    plot db(mag(v(sf_out))) xlimit 100 10k title 'Output Spectrum' ylabel 'Magnitude (dB)'
+.endc
+.end

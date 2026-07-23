@@ -1,0 +1,128 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_ff_n40C_1v95 Corner ===================================
+
+Startpoint: nreset (input port clocked by clk)
+Endpoint: _00_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                      0.150000    0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (ideal)
+                                  2.000000    2.000000 ^ input external delay
+    24    0.086808    0.296161    0.203069    2.203069 ^ nreset (in)
+                                                         nreset (net)
+                      0.296161    0.000000    2.203069 ^ _00_/RESET_B (sky130_fd_sc_hd__dfrtp_2)
+                                              2.203069   data arrival time
+
+                      0.150000   10.000000   10.000000   clock clk (rise edge)
+                                  0.000000   10.000000   clock network delay (ideal)
+                                 -0.250000    9.750000   clock uncertainty
+                                  0.000000    9.750000   clock reconvergence pessimism
+                                              9.750000 ^ _00_/CLK (sky130_fd_sc_hd__dfrtp_2)
+                                  0.085295    9.835296   library recovery time
+                                              9.835296   data required time
+---------------------------------------------------------------------------------------------
+                                              9.835296   data required time
+                                             -2.203069   data arrival time
+---------------------------------------------------------------------------------------------
+                                              7.632226   slack (MET)
+
+
+Startpoint: _08_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: sr_out (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                      0.150000    0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (ideal)
+                      0.150000    0.000000    0.000000 ^ _08_/CLK (sky130_fd_sc_hd__dfrtp_2)
+     1    0.033442    0.078319    0.325229    0.325229 v _08_/Q (sky130_fd_sc_hd__dfrtp_2)
+                                                         sr_out (net)
+                      0.078319    0.000000    0.325229 v sr_out (out)
+                                              0.325229   data arrival time
+
+                      0.150000   10.000000   10.000000   clock clk (rise edge)
+                                  0.000000   10.000000   clock network delay (ideal)
+                                 -0.250000    9.750000   clock uncertainty
+                                  0.000000    9.750000   clock reconvergence pessimism
+                                 -2.000000    7.750000   output external delay
+                                              7.750000   data required time
+---------------------------------------------------------------------------------------------
+                                              7.750000   data required time
+                                             -0.325229   data arrival time
+---------------------------------------------------------------------------------------------
+                                              7.424771   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_ff_n40C_1v95 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_ff_n40C_1v95 Corner ===================================
+
+max fanout
+
+Pin                                   Limit Fanout  Slack
+---------------------------------------------------------
+nreset                                   10     24    -14 (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 27 unannotated drivers.
+ D_in
+ clk
+ nreset
+ _00_/Q
+ _01_/Q
+ _02_/Q
+ _03_/Q
+ _04_/Q
+ _05_/Q
+ _06_/Q
+ _07_/Q
+ _08_/Q
+ _09_/Q
+ _10_/Q
+ _11_/Q
+ _12_/Q
+ _13_/Q
+ _14_/Q
+ _15_/Q
+ _16_/Q
+ _17_/Q
+ _18_/Q
+ _19_/Q
+ _20_/Q
+ _21_/Q
+ _22_/Q
+ _23_/Q
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 1
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

@@ -1,0 +1,50 @@
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.param L=0.4u W=10u Ccomp=1f Wp=10u Lp=0.13u
+.param Rbias_val=57.3k 
+
+Vdd vdd 0 1.2
+
+Rbias vdd nbias {Rbias_val}
+xbias nbias nbias 0 0 sg13_lv_nmos w={W} l={L}
+
+Vinp vinp 0 DC 0.6
+Vinn vinn 0 DC 0.6
+
+xpm1 outp outp vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+xpm2 outn outp vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+x1 outp vinp tail 0 sg13_lv_nmos w={W} l={L}
+x2 outn vinn tail 0 sg13_lv_nmos w={W} l={L}
+xtail tail nbias 0 0 sg13_lv_nmos w={W} l={L}
+
+xsfp sf_out outn vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+xload sf_out nbias 0 0 sg13_lv_nmos w={W} l={L}
+
+cc outn sf_out {Ccomp}
+cl sf_out 0 10p
+
+.control
+    op
+    
+    echo " "
+    echo "--- 1. Bias Currents (Id) ---"
+    print @n.xtail.nsg13_lv_nmos[ids]
+    print @n.x1.nsg13_lv_nmos[ids]
+    print @n.xsfp.nsg13_lv_pmos[ids]
+
+    echo " "
+    echo "--- 2. Transconductance (gm) ---"
+    print @n.x1.nsg13_lv_nmos[gm]
+    print @n.xsfp.nsg13_lv_pmos[gm]
+
+    echo " "
+    echo "--- 3. Output Conductance (gds) ---"
+    print @n.x2.nsg13_lv_nmos[gds]
+    print @n.xpm2.nsg13_lv_pmos[gds]
+    print @n.xsfp.nsg13_lv_pmos[gds]
+    print @n.xload.nsg13_lv_nmos[gds]
+
+    echo " "
+    echo "--- 4. Power Consumption ---"
+    print v(vdd) * @vdd[i]
+.endc
+.end

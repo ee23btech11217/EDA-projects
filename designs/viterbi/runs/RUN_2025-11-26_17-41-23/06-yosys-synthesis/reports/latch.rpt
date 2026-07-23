@@ -1,0 +1,16 @@
+
+22. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\bACS_322.\acs_ppm_out' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:135$327'.
+No latch inferred for signal `\bACS_322.\acs_Bx_out' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:135$327'.
+No latch inferred for signal `\bACS_322.\acs_ppm_ab' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+No latch inferred for signal `\bACS_322.\acs_ppm_cd' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+No latch inferred for signal `\bACS_322.\acs_Bx_ab' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+No latch inferred for signal `\bACS_322.\acs_Bx_cd' from process `\bACS_322.$proc$/foss/designs/viterbi/bACS_322.v:109$324'.
+No latch inferred for signal `\bTBDECISION_322.\best_state' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:80$342'.
+No latch inferred for signal `\bTBDECISION_322.\min_01' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_23' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_45' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_67' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_0123' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_4567' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.
+No latch inferred for signal `\bTBDECISION_322.\min_metric' from process `\bTBDECISION_322.$proc$/foss/designs/viterbi/bTBDECISION_322.v:41$334'.

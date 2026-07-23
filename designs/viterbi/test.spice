@@ -1,0 +1,75 @@
+* Viterbi Test with CSV Export
+* Fix: Extended simulation time to capture data after latency
+
+.title Viterbi File IO Test
+
+* 1. Libraries
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.include "runs/RUN_2025-11-26_17-41-23/final/spice/bVITERBI_322.spice"
+
+* 2. Parameters
+.param VDD_VAL = 1.8
+.param CLK_PERIOD = 20n
+* Increased simulation time to 2.5us to ensure we see the output toggle
+.param SIM_TIME = 2500n 
+
+* 3. Sources
+Vvpwr VPWR 0 DC {VDD_VAL}
+Vvgnd VGND 0 DC 0
+
+* Clock: 50MHz (20ns period)
+Vclock clock 0 PULSE(0 {VDD_VAL} 0 0.1n 0.1n {CLK_PERIOD/2 - 0.1n} {CLK_PERIOD})
+
+* Reset: 2 cycles (40ns)
+Vreset reset 0 PWL(0 {VDD_VAL} 40n {VDD_VAL} 40.1n 0)
+
+* Seq Ready: Always High
+Vseq seq_ready 0 DC {VDD_VAL}
+
+* Stimulus: Rx0 toggles to generate activity
+* Rx1/Rx2 are 0
+VRx0 Rx0 0 PULSE(0 {VDD_VAL} 100n 0.1n 0.1n 40n 80n)
+VRx1 Rx1 0 DC 0
+VRx2 Rx2 0 DC 0
+
+* 4. DUT
+* Pin order: Dx[0] Dx[1] Rx[0] Rx[1] Rx[2] VGND VPWR clock oe reset seq_ready sync_error
+Xviterbi out_dx0 out_dx1 Rx0 Rx1 Rx2 VGND VPWR clock out_oe reset seq_ready out_sync bVITERBI_322
+
+* 5. Load Resistors (prevent floating nodes)
+Rload_dx0 out_dx0 0 1G
+Rload_dx1 out_dx1 0 1G
+Rload_oe  out_oe  0 1G
+Rload_sync out_sync 0 1G
+
+* 6. Simulation Control
+.control
+    * Run for 2.5us (Latency is approx 0.8us, so data appears after that)
+    tran 10n 2500n
+
+    echo "Simulation finished. Writing data..."
+
+    * Print end-state values to file
+    print v(out_dx0) v(out_dx1) v(out_oe) v(out_sync) > output_values.txt
+    
+    * Save standard waveform data
+    write viterbi_waves.raw
+
+    * Export to CSV
+    * Using 'wrdata' creates a text file with columns: Time, Value1, Time, Value2...
+    * 'set wr_vecnames' adds headers
+    * 'set wr_singlescale' makes it a standard CSV with one Time column
+    set wr_vecnames
+    set wr_singlescale
+    wrdata viterbi_data.csv v(clock) v(reset) v(rx0) v(out_dx0) v(out_dx1) v(out_oe) v(out_sync)
+
+    * Power measurement
+    meas tran avg_i avg i(vvpwr)
+    let avg_pwr = avg_i * 1.8
+    echo "Average Power: $&avg_pwr Watts"
+
+    echo "Data exported to viterbi_data.csv"
+    quit
+.endc
+
+.end

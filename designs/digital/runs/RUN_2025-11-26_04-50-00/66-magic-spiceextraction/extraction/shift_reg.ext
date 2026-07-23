@@ -1,0 +1,1334 @@
+timestamp 1764129085
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_1_Left_15 1 0 1104 0 -1 3264
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_0_Left_14 1 0 1104 0 1 2176
+use sky130_fd_sc_hd__fill_2 FILLER_1_6 1 0 1656 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_1_3 1 0 1380 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_0_9 1 0 1932 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_6 1 0 1656 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_3 1 0 1380 0 1 2176
+use sky130_fd_sc_hd__dlygate4sd3_1 hold19 1 0 2392 0 1 2176
+use sky130_fd_sc_hd__fill_2 FILLER_0_12 1 0 2208 0 1 2176
+use sky130_fd_sc_hd__dfrtp_1 _18_ -1 0 3680 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_0_22 1 0 3128 0 1 2176
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_28 1 0 3680 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_1_28 1 0 3680 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_0_25 1 0 3404 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_1_31 1 0 3956 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_0_32 1 0 4048 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_29 1 0 3772 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_1_34 1 0 4232 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_0_35 1 0 4324 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_1_40 1 0 4784 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_1_37 1 0 4508 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_0_38 1 0 4600 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_41 1 0 4876 0 1 2176
+use sky130_fd_sc_hd__dlygate4sd3_1 hold17 -1 0 6256 0 -1 3264
+use sky130_fd_sc_hd__fill_2 FILLER_1_46 1 0 5336 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_1_43 1 0 5060 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_0_50 1 0 5704 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_47 1 0 5428 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_44 1 0 5152 0 1 2176
+use sky130_fd_sc_hd__dlygate4sd3_1 hold1 1 0 6440 0 -1 3264
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_1_30 1 0 6256 0 -1 3264
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_0_29 1 0 6256 0 1 2176
+use sky130_fd_sc_hd__fill_1 FILLER_1_57 1 0 6348 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_0_57 1 0 6348 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_53 1 0 5980 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_60 1 0 6624 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_1_69 1 0 7452 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_1_66 1 0 7176 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_0_69 1 0 7452 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_66 1 0 7176 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_63 1 0 6900 0 1 2176
+use sky130_fd_sc_hd__dlygate4sd3_1 hold5 -1 0 8740 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_1_72 1 0 7728 0 -1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_0_78 1 0 8280 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_75 1 0 8004 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_0_72 1 0 7728 0 1 2176
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_1_Right_1 -1 0 9016 0 -1 3264
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_0_Right_0 -1 0 9016 0 1 2176
+use sky130_fd_sc_hd__fill_2 FILLER_0_81 1 0 8556 0 1 2176
+use sky130_fd_sc_hd__decap_3 FILLER_2_3 1 0 1380 0 1 3264
+use sky130_fd_sc_hd__fill_2 FILLER_2_6 1 0 1656 0 1 3264
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_2_Left_16 1 0 1104 0 1 3264
+use sky130_fd_sc_hd__dfrtp_1 _17_ 1 0 1840 0 1 3264
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_2_31 1 0 3680 0 1 3264
+use sky130_fd_sc_hd__dfrtp_1 _22_ 1 0 4508 0 1 3264
+use sky130_fd_sc_hd__dlygate4sd3_1 hold3 -1 0 4508 0 1 3264
+use sky130_fd_sc_hd__dfrtp_1 _23_ 1 0 6348 0 1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_2_77 1 0 8188 0 1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_2_80 1 0 8464 0 1 3264
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_2_Right_2 -1 0 9016 0 1 3264
+use sky130_fd_sc_hd__decap_3 FILLER_3_3 1 0 1380 0 -1 4352
+use sky130_fd_sc_hd__fill_2 FILLER_3_6 1 0 1656 0 -1 4352
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_3_Left_17 1 0 1104 0 -1 4352
+use sky130_fd_sc_hd__dfrtp_1 _19_ 1 0 2576 0 -1 4352
+use sky130_fd_sc_hd__dlygate4sd3_1 hold9 1 0 1840 0 -1 4352
+use sky130_fd_sc_hd__dfrtp_1 _21_ 1 0 4416 0 -1 4352
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_3_32 1 0 6256 0 -1 4352
+use sky130_fd_sc_hd__dfrtp_1 _00_ -1 0 8188 0 -1 4352
+use sky130_fd_sc_hd__decap_3 FILLER_3_77 1 0 8188 0 -1 4352
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_3_Right_3 -1 0 9016 0 -1 4352
+use sky130_fd_sc_hd__clkbuf_1 input2 1 0 8464 0 -1 4352
+use sky130_fd_sc_hd__decap_3 FILLER_4_3 1 0 1380 0 1 4352
+use sky130_fd_sc_hd__fill_2 FILLER_4_6 1 0 1656 0 1 4352
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_4_Left_18 1 0 1104 0 1 4352
+use sky130_fd_sc_hd__dfrtp_1 _16_ -1 0 3680 0 1 4352
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_4_33 1 0 3680 0 1 4352
+use sky130_fd_sc_hd__dfrtp_1 _20_ 1 0 3772 0 1 4352
+use sky130_fd_sc_hd__dfrtp_1 _01_ 1 0 6348 0 1 4352
+use sky130_fd_sc_hd__dlygate4sd3_1 hold20 1 0 5612 0 1 4352
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_4_Right_4 -1 0 9016 0 1 4352
+use sky130_fd_sc_hd__clkbuf_4 fanout5 -1 0 8740 0 1 4352
+use sky130_fd_sc_hd__fill_2 FILLER_5_12 1 0 2208 0 -1 5440
+use sky130_fd_sc_hd__decap_3 FILLER_5_3 1 0 1380 0 -1 5440
+use sky130_fd_sc_hd__decap_3 FILLER_5_6 1 0 1656 0 -1 5440
+use sky130_fd_sc_hd__decap_3 FILLER_5_9 1 0 1932 0 -1 5440
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_5_Left_19 1 0 1104 0 -1 5440
+use sky130_fd_sc_hd__clkbuf_16 clkbuf_1_0__f_clk -1 0 4232 0 -1 5440
+use sky130_fd_sc_hd__decap_3 FILLER_5_34 1 0 4232 0 -1 5440
+use sky130_fd_sc_hd__decap_3 FILLER_5_37 1 0 4508 0 -1 5440
+use sky130_fd_sc_hd__dlygate4sd3_1 hold12 -1 0 5520 0 -1 5440
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_5_34 1 0 6256 0 -1 5440
+use sky130_fd_sc_hd__clkbuf_4 fanout4 -1 0 6900 0 -1 5440
+use sky130_fd_sc_hd__dlygate4sd3_1 hold2 1 0 5520 0 -1 5440
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_5_Right_5 -1 0 9016 0 -1 5440
+use sky130_fd_sc_hd__clkbuf_16 clkbuf_1_1__f_clk 1 0 6900 0 -1 5440
+use sky130_fd_sc_hd__decap_3 FILLER_6_3 1 0 1380 0 1 5440
+use sky130_fd_sc_hd__fill_2 FILLER_6_6 1 0 1656 0 1 5440
+use sky130_fd_sc_hd__decap_3 FILLER_7_3 1 0 1380 0 -1 6528
+use sky130_fd_sc_hd__fill_1 FILLER_7_6 1 0 1656 0 -1 6528
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_6_Left_20 1 0 1104 0 1 5440
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_7_Left_21 1 0 1104 0 -1 6528
+use sky130_fd_sc_hd__dfrtp_1 _13_ 1 0 2484 0 -1 6528
+use sky130_fd_sc_hd__dfrtp_1 _15_ -1 0 3680 0 1 5440
+use sky130_fd_sc_hd__dlygate4sd3_1 hold22 1 0 1748 0 -1 6528
+use sky130_fd_sc_hd__fill_1 FILLER_7_35 1 0 4324 0 -1 6528
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_6_35 1 0 3680 0 1 5440
+use sky130_fd_sc_hd__clkbuf_16 clkbuf_0_clk 1 0 4416 0 -1 6528
+use sky130_fd_sc_hd__dlygate4sd3_1 hold15 -1 0 4508 0 1 5440
+use sky130_fd_sc_hd__dlygate4sd3_1 hold4 -1 0 5244 0 1 5440
+use sky130_fd_sc_hd__fill_2 FILLER_6_45 1 0 5244 0 1 5440
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_7_36 1 0 6256 0 -1 6528
+use sky130_fd_sc_hd__dfrtp_1 _02_ -1 0 8004 0 1 5440
+use sky130_fd_sc_hd__dfrtp_1 _03_ -1 0 8188 0 -1 6528
+use sky130_fd_sc_hd__dlygate4sd3_1 hold23 -1 0 6164 0 1 5440
+use sky130_fd_sc_hd__fill_2 FILLER_7_81 1 0 8556 0 -1 6528
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_6_Right_6 -1 0 9016 0 1 5440
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_7_Right_7 -1 0 9016 0 -1 6528
+use sky130_fd_sc_hd__clkbuf_2 fanout6 -1 0 8556 0 -1 6528
+use sky130_fd_sc_hd__dlygate4sd3_1 hold8 -1 0 8740 0 1 5440
+use sky130_fd_sc_hd__fill_2 FILLER_8_3 1 0 1380 0 1 6528
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_8_Left_22 1 0 1104 0 1 6528
+use sky130_fd_sc_hd__dfrtp_1 _09_ 1 0 1564 0 1 6528
+use sky130_fd_sc_hd__decap_3 FILLER_8_25 1 0 3404 0 1 6528
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_8_37 1 0 3680 0 1 6528
+use sky130_fd_sc_hd__dfrtp_1 _14_ -1 0 5612 0 1 6528
+use sky130_fd_sc_hd__dfrtp_1 _08_ 1 0 6624 0 1 6528
+use sky130_fd_sc_hd__clkbuf_8 clkload0 1 0 5612 0 1 6528
+use sky130_fd_sc_hd__decap_3 FILLER_8_80 1 0 8464 0 1 6528
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_8_Right_8 -1 0 9016 0 1 6528
+use sky130_fd_sc_hd__decap_3 FILLER_9_3 1 0 1380 0 -1 7616
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_9_Left_23 1 0 1104 0 -1 7616
+use sky130_fd_sc_hd__dfrtp_1 _11_ 1 0 2392 0 -1 7616
+use sky130_fd_sc_hd__dlygate4sd3_1 hold21 1 0 1656 0 -1 7616
+use sky130_fd_sc_hd__fill_2 FILLER_9_34 1 0 4232 0 -1 7616
+use sky130_fd_sc_hd__dfrtp_1 _04_ 1 0 4416 0 -1 7616
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_9_38 1 0 6256 0 -1 7616
+use sky130_fd_sc_hd__dfrtp_1 _06_ -1 0 8188 0 -1 7616
+use sky130_fd_sc_hd__fill_2 FILLER_9_77 1 0 8188 0 -1 7616
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_9_Right_9 -1 0 9016 0 -1 7616
+use sky130_fd_sc_hd__buf_2 output3 1 0 8372 0 -1 7616
+use sky130_fd_sc_hd__decap_3 FILLER_10_3 1 0 1380 0 1 7616
+use sky130_fd_sc_hd__fill_2 FILLER_10_6 1 0 1656 0 1 7616
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_10_Left_24 1 0 1104 0 1 7616
+use sky130_fd_sc_hd__dfrtp_1 _10_ -1 0 3680 0 1 7616
+use sky130_fd_sc_hd__decap_3 FILLER_10_29 1 0 3772 0 1 7616
+use sky130_fd_sc_hd__fill_1 FILLER_10_32 1 0 4048 0 1 7616
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_10_39 1 0 3680 0 1 7616
+use sky130_fd_sc_hd__dlygate4sd3_1 hold14 1 0 4876 0 1 7616
+use sky130_fd_sc_hd__dlygate4sd3_1 hold7 -1 0 4876 0 1 7616
+use sky130_fd_sc_hd__decap_3 FILLER_10_49 1 0 5612 0 1 7616
+use sky130_fd_sc_hd__decap_3 FILLER_10_52 1 0 5888 0 1 7616
+use sky130_fd_sc_hd__dfrtp_1 _07_ -1 0 8004 0 1 7616
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_10_Right_10 -1 0 9016 0 1 7616
+use sky130_fd_sc_hd__dlygate4sd3_1 hold10 -1 0 8740 0 1 7616
+use sky130_fd_sc_hd__decap_3 FILLER_11_12 1 0 2208 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_6 1 0 1656 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_9 1 0 1932 0 -1 8704
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_11_Left_25 1 0 1104 0 -1 8704
+use sky130_fd_sc_hd__dfrtp_1 _12_ -1 0 4324 0 -1 8704
+use sky130_fd_sc_hd__clkbuf_1 input1 -1 0 1656 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_35 1 0 4324 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_38 1 0 4600 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_41 1 0 4876 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_44 1 0 5152 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_47 1 0 5428 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_50 1 0 5704 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_53 1 0 5980 0 -1 8704
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_11_40 1 0 6256 0 -1 8704
+use sky130_fd_sc_hd__dfrtp_1 _05_ 1 0 6348 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_77 1 0 8188 0 -1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_11_80 1 0 8464 0 -1 8704
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_11_Right_11 -1 0 9016 0 -1 8704
+use sky130_fd_sc_hd__fill_1 FILLER_12_12 1 0 2208 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_3 1 0 1380 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_6 1 0 1656 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_9 1 0 1932 0 1 8704
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_12_Left_26 1 0 1104 0 1 8704
+use sky130_fd_sc_hd__dlygate4sd3_1 hold11 1 0 2300 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_21 1 0 3036 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_24 1 0 3312 0 1 8704
+use sky130_fd_sc_hd__fill_1 FILLER_12_27 1 0 3588 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_37 1 0 4508 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_40 1 0 4784 0 1 8704
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_12_41 1 0 3680 0 1 8704
+use sky130_fd_sc_hd__dlygate4sd3_1 hold6 -1 0 4508 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_43 1 0 5060 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_46 1 0 5336 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_49 1 0 5612 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_52 1 0 5888 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_12_55 1 0 6164 0 1 8704
+use sky130_fd_sc_hd__fill_1 FILLER_12_58 1 0 6440 0 1 8704
+use sky130_fd_sc_hd__dlygate4sd3_1 hold16 1 0 6532 0 1 8704
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_12_Right_12 -1 0 9016 0 1 8704
+use sky130_fd_sc_hd__dlygate4sd3_1 hold13 -1 0 8740 0 1 8704
+use sky130_fd_sc_hd__dlygate4sd3_1 hold18 1 0 7268 0 1 8704
+use sky130_fd_sc_hd__decap_3 FILLER_13_12 1 0 2208 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_15 1 0 2484 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_18 1 0 2760 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_3 1 0 1380 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_6 1 0 1656 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_9 1 0 1932 0 -1 9792
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_13_Left_27 1 0 1104 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_21 1 0 3036 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_24 1 0 3312 0 -1 9792
+use sky130_fd_sc_hd__fill_1 FILLER_13_27 1 0 3588 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_29 1 0 3772 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_32 1 0 4048 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_35 1 0 4324 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_38 1 0 4600 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_41 1 0 4876 0 -1 9792
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_13_42 1 0 3680 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_44 1 0 5152 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_47 1 0 5428 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_50 1 0 5704 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_53 1 0 5980 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_57 1 0 6348 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_60 1 0 6624 0 -1 9792
+use sky130_fd_sc_hd__tapvpwrvgnd_1 TAP_TAPCELL_ROW_13_43 1 0 6256 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_63 1 0 6900 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_66 1 0 7176 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_69 1 0 7452 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_72 1 0 7728 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_75 1 0 8004 0 -1 9792
+use sky130_fd_sc_hd__decap_3 FILLER_13_78 1 0 8280 0 -1 9792
+use sky130_fd_sc_hd__fill_2 FILLER_13_81 1 0 8556 0 -1 9792
+use sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_13_Right_13 -1 0 9016 0 -1 9792
+port "VPWR" 2 4208 2128 4528 9840 m4
+port "VGND" 1 4868 2128 5188 9840 m4
+port "nreset" 4 9349 4088 10149 4208 m3
+port "clk" 3 0 7488 800 7608 m3
+port "sr_out" 5 9349 7488 10149 7608 m3
+port "D_in" 0 0 8168 800 8288 m3
+node "VPWR" 0 0 4208 2128 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "VGND" 0 0 4868 2128 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[9\]" 0 0 1869 2805 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[14\]" 0 0 8125 3349 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[13\]" 0 0 6285 3349 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net9" 0 0 3341 3077 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net7" 0 0 6653 3417 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net23" 0 0 4813 3417 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[8\]" 0 0 3617 3349 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[12\]" 0 0 6193 3009 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net15" 0 0 2145 3417 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net11" 0 0 7849 4029 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net25" 0 0 2881 4029 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "nreset" 0 0 9349 4088 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[7\]" 0 0 1869 4097 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net5" 0 0 8217 4505 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net26" 0 0 6285 4505 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[15\]" 0 0 5733 4573 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net4" 0 0 6469 4981 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net18" 0 0 4721 4165 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[11\]" 0 0 5457 5117 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[17\]" 0 0 5641 5185 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net10" 0 0 4077 4641 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net14" 0 0 7665 5593 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net21" 0 0 3341 5593 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[16\]" 0 0 8125 4777 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[10\]" 0 0 4353 3893 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net6" 0 0 6745 5185 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[18\]" 0 0 6101 5729 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "clknet_0_clk" 0 0 4169 5253 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net28" 0 0 2421 6069 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net8" 0 0 6193 5321 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[6\]" 0 0 1869 5865 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net2" 0 0 8401 6273 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "clk" 0 0 0 7488 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[5\]" 0 0 3801 6613 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net29" 0 0 4721 7293 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net3" 0 0 8401 6953 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_out" 0 0 9349 7488 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net27" 0 0 2329 7497 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net20" 0 0 5291 6953 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[19\]" 0 0 6193 7497 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[4\]" 0 0 4261 6409 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[2\]" 0 0 4169 7497 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[3\]" 0 0 1777 7361 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net1" 0 0 1593 8245 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net16" 0 0 6653 8381 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "clknet_1_0__leaf_clk" 0 0 1593 6749 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "clknet_1_1__leaf_clk" 0 0 4537 3553 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "D_in" 0 0 0 8168 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net13" 0 0 3985 8517 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net24" 0 0 7665 7769 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net22" 0 0 6916 6953 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net12" 0 0 3341 7769 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net17" 0 0 2697 7429 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "net19" 0 0 7849 7429 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[20\]" 0 0 8125 8585 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[21\]" 0 0 6377 7497 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[22\]" 0 0 6193 8041 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[0\]" 0 0 3341 6817 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "sr_reg\[1\]" 0 0 1869 8041 v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "PHY_EDGE_ROW_13_Right_13/VNB" "PHY_EDGE_ROW_13_Right_13/VGND" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "PHY_EDGE_ROW_13_Right_13/VGND" "FILLER_13_81/VNB"
+merge "FILLER_13_81/VNB" "FILLER_13_81/VGND"
+merge "FILLER_13_81/VGND" "FILLER_13_78/VNB"
+merge "FILLER_13_78/VNB" "FILLER_13_78/VGND"
+merge "FILLER_13_78/VGND" "FILLER_13_75/VNB"
+merge "FILLER_13_75/VNB" "FILLER_13_75/VGND"
+merge "FILLER_13_75/VGND" "FILLER_13_72/VNB"
+merge "FILLER_13_72/VNB" "FILLER_13_72/VGND"
+merge "FILLER_13_72/VGND" "FILLER_13_69/VNB"
+merge "FILLER_13_69/VNB" "FILLER_13_69/VGND"
+merge "FILLER_13_69/VGND" "FILLER_13_66/VNB"
+merge "FILLER_13_66/VNB" "FILLER_13_66/VGND"
+merge "FILLER_13_66/VGND" "FILLER_13_63/VNB"
+merge "FILLER_13_63/VNB" "FILLER_13_63/VGND"
+merge "FILLER_13_63/VGND" "TAP_TAPCELL_ROW_13_43/VGND"
+merge "TAP_TAPCELL_ROW_13_43/VGND" "FILLER_13_60/VNB"
+merge "FILLER_13_60/VNB" "FILLER_13_60/VGND"
+merge "FILLER_13_60/VGND" "FILLER_13_57/VNB"
+merge "FILLER_13_57/VNB" "FILLER_13_57/VGND"
+merge "FILLER_13_57/VGND" "FILLER_13_53/VNB"
+merge "FILLER_13_53/VNB" "FILLER_13_53/VGND"
+merge "FILLER_13_53/VGND" "FILLER_13_50/VNB"
+merge "FILLER_13_50/VNB" "FILLER_13_50/VGND"
+merge "FILLER_13_50/VGND" "FILLER_13_47/VNB"
+merge "FILLER_13_47/VNB" "FILLER_13_47/VGND"
+merge "FILLER_13_47/VGND" "FILLER_13_44/VNB"
+merge "FILLER_13_44/VNB" "FILLER_13_44/VGND"
+merge "FILLER_13_44/VGND" "FILLER_13_41/VNB"
+merge "FILLER_13_41/VNB" "FILLER_13_41/VGND"
+merge "FILLER_13_41/VGND" "FILLER_13_38/VNB"
+merge "FILLER_13_38/VNB" "FILLER_13_38/VGND"
+merge "FILLER_13_38/VGND" "FILLER_13_35/VNB"
+merge "FILLER_13_35/VNB" "FILLER_13_35/VGND"
+merge "FILLER_13_35/VGND" "TAP_TAPCELL_ROW_13_42/VGND"
+merge "TAP_TAPCELL_ROW_13_42/VGND" "FILLER_13_32/VNB"
+merge "FILLER_13_32/VNB" "FILLER_13_32/VGND"
+merge "FILLER_13_32/VGND" "FILLER_13_29/VNB"
+merge "FILLER_13_29/VNB" "FILLER_13_29/VGND"
+merge "FILLER_13_29/VGND" "FILLER_13_27/VNB"
+merge "FILLER_13_27/VNB" "FILLER_13_27/VGND"
+merge "FILLER_13_27/VGND" "FILLER_13_24/VNB"
+merge "FILLER_13_24/VNB" "FILLER_13_24/VGND"
+merge "FILLER_13_24/VGND" "FILLER_13_21/VNB"
+merge "FILLER_13_21/VNB" "FILLER_13_21/VGND"
+merge "FILLER_13_21/VGND" "FILLER_13_9/VNB"
+merge "FILLER_13_9/VNB" "FILLER_13_9/VGND"
+merge "FILLER_13_9/VGND" "FILLER_13_6/VNB"
+merge "FILLER_13_6/VNB" "FILLER_13_6/VGND"
+merge "FILLER_13_6/VGND" "FILLER_13_18/VNB"
+merge "FILLER_13_18/VNB" "FILLER_13_18/VGND"
+merge "FILLER_13_18/VGND" "FILLER_13_15/VNB"
+merge "FILLER_13_15/VNB" "FILLER_13_15/VGND"
+merge "FILLER_13_15/VGND" "FILLER_13_12/VNB"
+merge "FILLER_13_12/VNB" "FILLER_13_12/VGND"
+merge "FILLER_13_12/VGND" "PHY_EDGE_ROW_13_Left_27/VNB"
+merge "PHY_EDGE_ROW_13_Left_27/VNB" "PHY_EDGE_ROW_13_Left_27/VGND"
+merge "PHY_EDGE_ROW_13_Left_27/VGND" "FILLER_13_3/VNB"
+merge "FILLER_13_3/VNB" "FILLER_13_3/VGND"
+merge "FILLER_13_3/VGND" "PHY_EDGE_ROW_12_Right_12/VNB"
+merge "PHY_EDGE_ROW_12_Right_12/VNB" "PHY_EDGE_ROW_12_Right_12/VGND"
+merge "PHY_EDGE_ROW_12_Right_12/VGND" "PHY_EDGE_ROW_11_Right_11/VNB"
+merge "PHY_EDGE_ROW_11_Right_11/VNB" "PHY_EDGE_ROW_11_Right_11/VGND"
+merge "PHY_EDGE_ROW_11_Right_11/VGND" "FILLER_11_80/VNB"
+merge "FILLER_11_80/VNB" "FILLER_11_80/VGND"
+merge "FILLER_11_80/VGND" "hold18/VNB"
+merge "hold18/VNB" "hold18/VGND"
+merge "hold18/VGND" "hold13/VNB"
+merge "hold13/VNB" "hold13/VGND"
+merge "hold13/VGND" "FILLER_11_77/VNB"
+merge "FILLER_11_77/VNB" "FILLER_11_77/VGND"
+merge "FILLER_11_77/VGND" "hold16/VNB"
+merge "hold16/VNB" "hold16/VGND"
+merge "hold16/VGND" "FILLER_12_58/VNB"
+merge "FILLER_12_58/VNB" "FILLER_12_58/VGND"
+merge "FILLER_12_58/VGND" "FILLER_12_55/VNB"
+merge "FILLER_12_55/VNB" "FILLER_12_55/VGND"
+merge "FILLER_12_55/VGND" "FILLER_12_52/VNB"
+merge "FILLER_12_52/VNB" "FILLER_12_52/VGND"
+merge "FILLER_12_52/VGND" "FILLER_12_49/VGND"
+merge "FILLER_12_49/VGND" "_05_/VNB"
+merge "_05_/VNB" "_05_/VGND"
+merge "_05_/VGND" "TAP_TAPCELL_ROW_11_40/VGND"
+merge "TAP_TAPCELL_ROW_11_40/VGND" "FILLER_11_53/VNB"
+merge "FILLER_11_53/VNB" "FILLER_11_53/VGND"
+merge "FILLER_11_53/VGND" "FILLER_11_50/VNB"
+merge "FILLER_11_50/VNB" "FILLER_11_50/VGND"
+merge "FILLER_11_50/VGND" "FILLER_12_49/VNB"
+merge "FILLER_12_49/VNB" "FILLER_12_46/VNB"
+merge "FILLER_12_46/VNB" "FILLER_12_46/VGND"
+merge "FILLER_12_46/VGND" "FILLER_12_43/VNB"
+merge "FILLER_12_43/VNB" "FILLER_12_43/VGND"
+merge "FILLER_12_43/VGND" "FILLER_12_40/VNB"
+merge "FILLER_12_40/VNB" "FILLER_12_40/VGND"
+merge "FILLER_12_40/VGND" "FILLER_12_37/VNB"
+merge "FILLER_12_37/VNB" "FILLER_12_37/VGND"
+merge "FILLER_12_37/VGND" "FILLER_11_47/VNB"
+merge "FILLER_11_47/VNB" "FILLER_11_47/VGND"
+merge "FILLER_11_47/VGND" "FILLER_11_44/VNB"
+merge "FILLER_11_44/VNB" "FILLER_11_44/VGND"
+merge "FILLER_11_44/VGND" "FILLER_11_41/VNB"
+merge "FILLER_11_41/VNB" "FILLER_11_41/VGND"
+merge "FILLER_11_41/VGND" "FILLER_11_38/VNB"
+merge "FILLER_11_38/VNB" "FILLER_11_38/VGND"
+merge "FILLER_11_38/VGND" "FILLER_11_35/VNB"
+merge "FILLER_11_35/VNB" "FILLER_11_35/VGND"
+merge "FILLER_11_35/VGND" "hold6/VNB"
+merge "hold6/VNB" "hold6/VGND"
+merge "hold6/VGND" "TAP_TAPCELL_ROW_12_41/VGND"
+merge "TAP_TAPCELL_ROW_12_41/VGND" "FILLER_12_27/VNB"
+merge "FILLER_12_27/VNB" "FILLER_12_27/VGND"
+merge "FILLER_12_27/VGND" "FILLER_12_24/VNB"
+merge "FILLER_12_24/VNB" "FILLER_12_24/VGND"
+merge "FILLER_12_24/VGND" "FILLER_12_21/VNB"
+merge "FILLER_12_21/VNB" "FILLER_12_21/VGND"
+merge "FILLER_12_21/VGND" "hold11/VNB"
+merge "hold11/VNB" "hold11/VGND"
+merge "hold11/VGND" "FILLER_12_9/VNB"
+merge "FILLER_12_9/VNB" "FILLER_12_9/VGND"
+merge "FILLER_12_9/VGND" "FILLER_12_6/VNB"
+merge "FILLER_12_6/VNB" "FILLER_12_6/VGND"
+merge "FILLER_12_6/VGND" "FILLER_12_12/VNB"
+merge "FILLER_12_12/VNB" "FILLER_12_12/VGND"
+merge "FILLER_12_12/VGND" "_12_/VNB"
+merge "_12_/VNB" "_12_/VGND"
+merge "_12_/VGND" "FILLER_11_9/VNB"
+merge "FILLER_11_9/VNB" "FILLER_11_9/VGND"
+merge "FILLER_11_9/VGND" "FILLER_11_6/VNB"
+merge "FILLER_11_6/VNB" "FILLER_11_6/VGND"
+merge "FILLER_11_6/VGND" "FILLER_11_12/VNB"
+merge "FILLER_11_12/VNB" "FILLER_11_12/VGND"
+merge "FILLER_11_12/VGND" "PHY_EDGE_ROW_12_Left_26/VNB"
+merge "PHY_EDGE_ROW_12_Left_26/VNB" "PHY_EDGE_ROW_12_Left_26/VGND"
+merge "PHY_EDGE_ROW_12_Left_26/VGND" "FILLER_12_3/VNB"
+merge "FILLER_12_3/VNB" "FILLER_12_3/VGND"
+merge "FILLER_12_3/VGND" "input1/VNB"
+merge "input1/VNB" "input1/VGND"
+merge "input1/VGND" "PHY_EDGE_ROW_11_Left_25/VNB"
+merge "PHY_EDGE_ROW_11_Left_25/VNB" "PHY_EDGE_ROW_11_Left_25/VGND"
+merge "PHY_EDGE_ROW_11_Left_25/VGND" "PHY_EDGE_ROW_10_Right_10/VNB"
+merge "PHY_EDGE_ROW_10_Right_10/VNB" "PHY_EDGE_ROW_10_Right_10/VGND"
+merge "PHY_EDGE_ROW_10_Right_10/VGND" "PHY_EDGE_ROW_9_Right_9/VNB"
+merge "PHY_EDGE_ROW_9_Right_9/VNB" "PHY_EDGE_ROW_9_Right_9/VGND"
+merge "PHY_EDGE_ROW_9_Right_9/VGND" "PHY_EDGE_ROW_8_Right_8/VNB"
+merge "PHY_EDGE_ROW_8_Right_8/VNB" "PHY_EDGE_ROW_8_Right_8/VGND"
+merge "PHY_EDGE_ROW_8_Right_8/VGND" "FILLER_8_80/VNB"
+merge "FILLER_8_80/VNB" "FILLER_8_80/VGND"
+merge "FILLER_8_80/VGND" "PHY_EDGE_ROW_7_Right_7/VGND"
+merge "PHY_EDGE_ROW_7_Right_7/VGND" "FILLER_7_81/VGND"
+merge "FILLER_7_81/VGND" "hold10/VNB"
+merge "hold10/VNB" "hold10/VGND"
+merge "hold10/VGND" "output3/VNB"
+merge "output3/VNB" "output3/VGND"
+merge "output3/VGND" "FILLER_9_77/VNB"
+merge "FILLER_9_77/VNB" "FILLER_9_77/VGND"
+merge "FILLER_9_77/VGND" "fanout6/VGND"
+merge "fanout6/VGND" "_07_/VNB"
+merge "_07_/VNB" "_07_/VGND"
+merge "_07_/VGND" "FILLER_10_52/VNB"
+merge "FILLER_10_52/VNB" "FILLER_10_52/VGND"
+merge "FILLER_10_52/VGND" "FILLER_10_49/VGND"
+merge "FILLER_10_49/VGND" "_06_/VNB"
+merge "_06_/VNB" "_06_/VGND"
+merge "_06_/VGND" "TAP_TAPCELL_ROW_9_38/VGND"
+merge "TAP_TAPCELL_ROW_9_38/VGND" "clkload0/VGND"
+merge "clkload0/VGND" "_08_/VNB"
+merge "_08_/VNB" "_08_/VGND"
+merge "_08_/VGND" "_03_/VGND"
+merge "_03_/VGND" "FILLER_10_49/VNB"
+merge "FILLER_10_49/VNB" "hold14/VNB"
+merge "hold14/VNB" "hold14/VGND"
+merge "hold14/VGND" "_04_/VNB"
+merge "_04_/VNB" "_04_/VGND"
+merge "_04_/VGND" "FILLER_9_34/VGND"
+merge "FILLER_9_34/VGND" "clkload0/VNB"
+merge "clkload0/VNB" "clkbuf_0_clk/VGND"
+merge "clkbuf_0_clk/VGND" "FILLER_7_35/VGND"
+merge "FILLER_7_35/VGND" "hold7/VNB"
+merge "hold7/VNB" "hold7/VGND"
+merge "hold7/VGND" "TAP_TAPCELL_ROW_10_39/VGND"
+merge "TAP_TAPCELL_ROW_10_39/VGND" "FILLER_10_32/VNB"
+merge "FILLER_10_32/VNB" "FILLER_10_32/VGND"
+merge "FILLER_10_32/VGND" "FILLER_10_29/VNB"
+merge "FILLER_10_29/VNB" "FILLER_10_29/VGND"
+merge "FILLER_10_29/VGND" "FILLER_9_34/VNB"
+merge "FILLER_9_34/VNB" "_14_/VNB"
+merge "_14_/VNB" "_14_/VGND"
+merge "_14_/VGND" "TAP_TAPCELL_ROW_8_37/VGND"
+merge "TAP_TAPCELL_ROW_8_37/VGND" "FILLER_8_25/VNB"
+merge "FILLER_8_25/VNB" "FILLER_8_25/VGND"
+merge "FILLER_8_25/VGND" "_10_/VNB"
+merge "_10_/VNB" "_10_/VGND"
+merge "_10_/VGND" "FILLER_10_6/VNB"
+merge "FILLER_10_6/VNB" "FILLER_10_6/VGND"
+merge "FILLER_10_6/VGND" "hold21/VNB"
+merge "hold21/VNB" "hold21/VGND"
+merge "hold21/VGND" "_11_/VNB"
+merge "_11_/VNB" "_11_/VGND"
+merge "_11_/VGND" "_09_/VNB"
+merge "_09_/VNB" "_09_/VGND"
+merge "_09_/VGND" "hold22/VGND"
+merge "hold22/VGND" "_13_/VGND"
+merge "_13_/VGND" "FILLER_7_6/VGND"
+merge "FILLER_7_6/VGND" "PHY_EDGE_ROW_10_Left_24/VNB"
+merge "PHY_EDGE_ROW_10_Left_24/VNB" "PHY_EDGE_ROW_10_Left_24/VGND"
+merge "PHY_EDGE_ROW_10_Left_24/VGND" "FILLER_10_3/VNB"
+merge "FILLER_10_3/VNB" "FILLER_10_3/VGND"
+merge "FILLER_10_3/VGND" "PHY_EDGE_ROW_9_Left_23/VNB"
+merge "PHY_EDGE_ROW_9_Left_23/VNB" "PHY_EDGE_ROW_9_Left_23/VGND"
+merge "PHY_EDGE_ROW_9_Left_23/VGND" "FILLER_9_3/VNB"
+merge "FILLER_9_3/VNB" "FILLER_9_3/VGND"
+merge "FILLER_9_3/VGND" "PHY_EDGE_ROW_8_Left_22/VNB"
+merge "PHY_EDGE_ROW_8_Left_22/VNB" "PHY_EDGE_ROW_8_Left_22/VGND"
+merge "PHY_EDGE_ROW_8_Left_22/VGND" "FILLER_8_3/VNB"
+merge "FILLER_8_3/VNB" "FILLER_8_3/VGND"
+merge "FILLER_8_3/VGND" "PHY_EDGE_ROW_7_Left_21/VGND"
+merge "PHY_EDGE_ROW_7_Left_21/VGND" "FILLER_7_3/VGND"
+merge "FILLER_7_3/VGND" "PHY_EDGE_ROW_7_Right_7/VNB"
+merge "PHY_EDGE_ROW_7_Right_7/VNB" "PHY_EDGE_ROW_6_Right_6/VNB"
+merge "PHY_EDGE_ROW_6_Right_6/VNB" "PHY_EDGE_ROW_6_Right_6/VGND"
+merge "PHY_EDGE_ROW_6_Right_6/VGND" "FILLER_7_81/VNB"
+merge "FILLER_7_81/VNB" "PHY_EDGE_ROW_5_Right_5/VGND"
+merge "PHY_EDGE_ROW_5_Right_5/VGND" "hold8/VNB"
+merge "hold8/VNB" "hold8/VGND"
+merge "hold8/VGND" "fanout6/VNB"
+merge "fanout6/VNB" "_03_/VNB"
+merge "_03_/VNB" "_02_/VNB"
+merge "_02_/VNB" "_02_/VGND"
+merge "_02_/VGND" "TAP_TAPCELL_ROW_7_36/VGND"
+merge "TAP_TAPCELL_ROW_7_36/VGND" "clkbuf_1_1__f_clk/VGND"
+merge "clkbuf_1_1__f_clk/VGND" "fanout4/VGND"
+merge "fanout4/VGND" "hold23/VNB"
+merge "hold23/VNB" "hold23/VGND"
+merge "hold23/VGND" "FILLER_6_45/VNB"
+merge "FILLER_6_45/VNB" "FILLER_6_45/VGND"
+merge "FILLER_6_45/VGND" "hold4/VNB"
+merge "hold4/VNB" "hold4/VGND"
+merge "hold4/VGND" "clkbuf_0_clk/VNB"
+merge "clkbuf_0_clk/VNB" "FILLER_7_35/VNB"
+merge "FILLER_7_35/VNB" "hold2/VGND"
+merge "hold2/VGND" "hold12/VGND"
+merge "hold12/VGND" "FILLER_5_37/VGND"
+merge "FILLER_5_37/VGND" "FILLER_5_34/VGND"
+merge "FILLER_5_34/VGND" "hold15/VNB"
+merge "hold15/VNB" "hold15/VGND"
+merge "hold15/VGND" "TAP_TAPCELL_ROW_6_35/VGND"
+merge "TAP_TAPCELL_ROW_6_35/VGND" "hold22/VNB"
+merge "hold22/VNB" "_15_/VNB"
+merge "_15_/VNB" "_15_/VGND"
+merge "_15_/VGND" "_13_/VNB"
+merge "_13_/VNB" "FILLER_7_6/VNB"
+merge "FILLER_7_6/VNB" "FILLER_6_6/VNB"
+merge "FILLER_6_6/VNB" "FILLER_6_6/VGND"
+merge "FILLER_6_6/VGND" "clkbuf_1_0__f_clk/VGND"
+merge "clkbuf_1_0__f_clk/VGND" "FILLER_5_9/VGND"
+merge "FILLER_5_9/VGND" "FILLER_5_6/VGND"
+merge "FILLER_5_6/VGND" "FILLER_5_12/VGND"
+merge "FILLER_5_12/VGND" "PHY_EDGE_ROW_7_Left_21/VNB"
+merge "PHY_EDGE_ROW_7_Left_21/VNB" "PHY_EDGE_ROW_6_Left_20/VNB"
+merge "PHY_EDGE_ROW_6_Left_20/VNB" "PHY_EDGE_ROW_6_Left_20/VGND"
+merge "PHY_EDGE_ROW_6_Left_20/VGND" "FILLER_7_3/VNB"
+merge "FILLER_7_3/VNB" "FILLER_6_3/VNB"
+merge "FILLER_6_3/VNB" "FILLER_6_3/VGND"
+merge "FILLER_6_3/VGND" "PHY_EDGE_ROW_5_Left_19/VGND"
+merge "PHY_EDGE_ROW_5_Left_19/VGND" "FILLER_5_3/VGND"
+merge "FILLER_5_3/VGND" "PHY_EDGE_ROW_5_Right_5/VNB"
+merge "PHY_EDGE_ROW_5_Right_5/VNB" "PHY_EDGE_ROW_4_Right_4/VNB"
+merge "PHY_EDGE_ROW_4_Right_4/VNB" "PHY_EDGE_ROW_4_Right_4/VGND"
+merge "PHY_EDGE_ROW_4_Right_4/VGND" "input2/VNB"
+merge "input2/VNB" "input2/VGND"
+merge "input2/VGND" "PHY_EDGE_ROW_3_Right_3/VNB"
+merge "PHY_EDGE_ROW_3_Right_3/VNB" "PHY_EDGE_ROW_3_Right_3/VGND"
+merge "PHY_EDGE_ROW_3_Right_3/VGND" "fanout5/VNB"
+merge "fanout5/VNB" "fanout5/VGND"
+merge "fanout5/VGND" "FILLER_3_77/VNB"
+merge "FILLER_3_77/VNB" "FILLER_3_77/VGND"
+merge "FILLER_3_77/VGND" "clkbuf_1_1__f_clk/VNB"
+merge "clkbuf_1_1__f_clk/VNB" "fanout4/VNB"
+merge "fanout4/VNB" "TAP_TAPCELL_ROW_5_34/VGND"
+merge "TAP_TAPCELL_ROW_5_34/VGND" "hold20/VGND"
+merge "hold20/VGND" "_01_/VNB"
+merge "_01_/VNB" "_01_/VGND"
+merge "_01_/VGND" "_00_/VNB"
+merge "_00_/VNB" "_00_/VGND"
+merge "_00_/VGND" "TAP_TAPCELL_ROW_3_32/VGND"
+merge "TAP_TAPCELL_ROW_3_32/VGND" "hold2/VNB"
+merge "hold2/VNB" "hold12/VNB"
+merge "hold12/VNB" "FILLER_5_37/VNB"
+merge "FILLER_5_37/VNB" "hold20/VNB"
+merge "hold20/VNB" "_21_/VNB"
+merge "_21_/VNB" "_21_/VGND"
+merge "_21_/VGND" "FILLER_5_34/VNB"
+merge "FILLER_5_34/VNB" "_20_/VNB"
+merge "_20_/VNB" "_20_/VGND"
+merge "_20_/VGND" "TAP_TAPCELL_ROW_4_33/VGND"
+merge "TAP_TAPCELL_ROW_4_33/VGND" "clkbuf_1_0__f_clk/VNB"
+merge "clkbuf_1_0__f_clk/VNB" "FILLER_5_9/VNB"
+merge "FILLER_5_9/VNB" "FILLER_5_6/VNB"
+merge "FILLER_5_6/VNB" "FILLER_5_12/VNB"
+merge "FILLER_5_12/VNB" "_16_/VNB"
+merge "_16_/VNB" "_16_/VGND"
+merge "_16_/VGND" "FILLER_4_6/VNB"
+merge "FILLER_4_6/VNB" "FILLER_4_6/VGND"
+merge "FILLER_4_6/VGND" "hold9/VNB"
+merge "hold9/VNB" "hold9/VGND"
+merge "hold9/VGND" "_19_/VNB"
+merge "_19_/VNB" "_19_/VGND"
+merge "_19_/VGND" "FILLER_3_6/VNB"
+merge "FILLER_3_6/VNB" "FILLER_3_6/VGND"
+merge "FILLER_3_6/VGND" "PHY_EDGE_ROW_5_Left_19/VNB"
+merge "PHY_EDGE_ROW_5_Left_19/VNB" "FILLER_5_3/VNB"
+merge "FILLER_5_3/VNB" "PHY_EDGE_ROW_4_Left_18/VNB"
+merge "PHY_EDGE_ROW_4_Left_18/VNB" "PHY_EDGE_ROW_4_Left_18/VGND"
+merge "PHY_EDGE_ROW_4_Left_18/VGND" "FILLER_4_3/VNB"
+merge "FILLER_4_3/VNB" "FILLER_4_3/VGND"
+merge "FILLER_4_3/VGND" "PHY_EDGE_ROW_3_Left_17/VNB"
+merge "PHY_EDGE_ROW_3_Left_17/VNB" "PHY_EDGE_ROW_3_Left_17/VGND"
+merge "PHY_EDGE_ROW_3_Left_17/VGND" "FILLER_3_3/VNB"
+merge "FILLER_3_3/VNB" "FILLER_3_3/VGND"
+merge "FILLER_3_3/VGND" "PHY_EDGE_ROW_2_Right_2/VNB"
+merge "PHY_EDGE_ROW_2_Right_2/VNB" "PHY_EDGE_ROW_2_Right_2/VGND"
+merge "PHY_EDGE_ROW_2_Right_2/VGND" "FILLER_2_80/VNB"
+merge "FILLER_2_80/VNB" "FILLER_2_80/VGND"
+merge "FILLER_2_80/VGND" "FILLER_0_81/VNB"
+merge "FILLER_0_81/VNB" "FILLER_0_81/VGND"
+merge "FILLER_0_81/VGND" "PHY_EDGE_ROW_0_Right_0/VNB"
+merge "PHY_EDGE_ROW_0_Right_0/VNB" "PHY_EDGE_ROW_0_Right_0/VGND"
+merge "PHY_EDGE_ROW_0_Right_0/VGND" "PHY_EDGE_ROW_1_Right_1/VNB"
+merge "PHY_EDGE_ROW_1_Right_1/VNB" "PHY_EDGE_ROW_1_Right_1/VGND"
+merge "PHY_EDGE_ROW_1_Right_1/VGND" "FILLER_2_77/VNB"
+merge "FILLER_2_77/VNB" "FILLER_2_77/VGND"
+merge "FILLER_2_77/VGND" "FILLER_0_72/VNB"
+merge "FILLER_0_72/VNB" "FILLER_0_72/VGND"
+merge "FILLER_0_72/VGND" "FILLER_0_75/VNB"
+merge "FILLER_0_75/VNB" "FILLER_0_75/VGND"
+merge "FILLER_0_75/VGND" "FILLER_0_78/VNB"
+merge "FILLER_0_78/VNB" "FILLER_0_78/VGND"
+merge "FILLER_0_78/VGND" "FILLER_1_72/VNB"
+merge "FILLER_1_72/VNB" "FILLER_1_72/VGND"
+merge "FILLER_1_72/VGND" "hold5/VNB"
+merge "hold5/VNB" "hold5/VGND"
+merge "hold5/VGND" "FILLER_0_66/VNB"
+merge "FILLER_0_66/VNB" "FILLER_0_66/VGND"
+merge "FILLER_0_66/VGND" "FILLER_0_69/VNB"
+merge "FILLER_0_69/VNB" "FILLER_0_69/VGND"
+merge "FILLER_0_69/VGND" "FILLER_1_66/VNB"
+merge "FILLER_1_66/VNB" "FILLER_1_66/VGND"
+merge "FILLER_1_66/VGND" "FILLER_1_69/VNB"
+merge "FILLER_1_69/VNB" "FILLER_1_69/VGND"
+merge "FILLER_1_69/VGND" "_23_/VNB"
+merge "_23_/VNB" "_23_/VGND"
+merge "_23_/VGND" "FILLER_0_63/VNB"
+merge "FILLER_0_63/VNB" "FILLER_0_63/VGND"
+merge "FILLER_0_63/VGND" "FILLER_0_60/VNB"
+merge "FILLER_0_60/VNB" "FILLER_0_60/VGND"
+merge "FILLER_0_60/VGND" "FILLER_0_53/VNB"
+merge "FILLER_0_53/VNB" "FILLER_0_53/VGND"
+merge "FILLER_0_53/VGND" "FILLER_0_57/VNB"
+merge "FILLER_0_57/VNB" "FILLER_0_57/VGND"
+merge "FILLER_0_57/VGND" "FILLER_1_57/VNB"
+merge "FILLER_1_57/VNB" "FILLER_1_57/VGND"
+merge "FILLER_1_57/VGND" "TAP_TAPCELL_ROW_0_29/VGND"
+merge "TAP_TAPCELL_ROW_0_29/VGND" "TAP_TAPCELL_ROW_1_30/VGND"
+merge "TAP_TAPCELL_ROW_1_30/VGND" "hold1/VNB"
+merge "hold1/VNB" "hold1/VGND"
+merge "hold1/VGND" "FILLER_0_50/VNB"
+merge "FILLER_0_50/VNB" "FILLER_0_50/VGND"
+merge "FILLER_0_50/VGND" "_22_/VNB"
+merge "_22_/VNB" "_22_/VGND"
+merge "_22_/VGND" "FILLER_0_44/VNB"
+merge "FILLER_0_44/VNB" "FILLER_0_44/VGND"
+merge "FILLER_0_44/VGND" "FILLER_0_47/VNB"
+merge "FILLER_0_47/VNB" "FILLER_0_47/VGND"
+merge "FILLER_0_47/VGND" "FILLER_1_43/VNB"
+merge "FILLER_1_43/VNB" "FILLER_1_43/VGND"
+merge "FILLER_1_43/VGND" "FILLER_1_46/VNB"
+merge "FILLER_1_46/VNB" "FILLER_1_46/VGND"
+merge "FILLER_1_46/VGND" "hold17/VNB"
+merge "hold17/VNB" "hold17/VGND"
+merge "hold17/VGND" "FILLER_0_41/VNB"
+merge "FILLER_0_41/VNB" "FILLER_0_41/VGND"
+merge "FILLER_0_41/VGND" "FILLER_0_38/VNB"
+merge "FILLER_0_38/VNB" "FILLER_0_38/VGND"
+merge "FILLER_0_38/VGND" "FILLER_1_37/VNB"
+merge "FILLER_1_37/VNB" "FILLER_1_37/VGND"
+merge "FILLER_1_37/VGND" "FILLER_1_40/VNB"
+merge "FILLER_1_40/VNB" "FILLER_1_40/VGND"
+merge "FILLER_1_40/VGND" "FILLER_0_35/VNB"
+merge "FILLER_0_35/VNB" "FILLER_0_35/VGND"
+merge "FILLER_0_35/VGND" "FILLER_1_34/VGND"
+merge "FILLER_1_34/VGND" "hold3/VNB"
+merge "hold3/VNB" "hold3/VGND"
+merge "hold3/VGND" "TAP_TAPCELL_ROW_2_31/VGND"
+merge "TAP_TAPCELL_ROW_2_31/VGND" "FILLER_1_34/VNB"
+merge "FILLER_1_34/VNB" "FILLER_0_29/VNB"
+merge "FILLER_0_29/VNB" "FILLER_0_29/VGND"
+merge "FILLER_0_29/VGND" "FILLER_0_32/VNB"
+merge "FILLER_0_32/VNB" "FILLER_0_32/VGND"
+merge "FILLER_0_32/VGND" "FILLER_1_31/VNB"
+merge "FILLER_1_31/VNB" "FILLER_1_31/VGND"
+merge "FILLER_1_31/VGND" "FILLER_0_25/VNB"
+merge "FILLER_0_25/VNB" "FILLER_0_25/VGND"
+merge "FILLER_0_25/VGND" "FILLER_1_28/VNB"
+merge "FILLER_1_28/VNB" "FILLER_1_28/VGND"
+merge "FILLER_1_28/VGND" "TAP_TAPCELL_ROW_0_28/VGND"
+merge "TAP_TAPCELL_ROW_0_28/VGND" "FILLER_0_22/VNB"
+merge "FILLER_0_22/VNB" "_17_/VNB"
+merge "_17_/VNB" "FILLER_2_6/VNB"
+merge "FILLER_2_6/VNB" "_18_/VNB"
+merge "_18_/VNB" "FILLER_0_12/VNB"
+merge "FILLER_0_12/VNB" "hold19/VNB"
+merge "hold19/VNB" "FILLER_0_6/VNB"
+merge "FILLER_0_6/VNB" "FILLER_0_9/VNB"
+merge "FILLER_0_9/VNB" "FILLER_1_6/VNB"
+merge "FILLER_1_6/VNB" "PHY_EDGE_ROW_2_Left_16/VNB"
+merge "PHY_EDGE_ROW_2_Left_16/VNB" "FILLER_2_3/VNB"
+merge "FILLER_2_3/VNB" "FILLER_0_3/VNB"
+merge "FILLER_0_3/VNB" "FILLER_1_3/VNB"
+merge "FILLER_1_3/VNB" "PHY_EDGE_ROW_0_Left_14/VNB"
+merge "PHY_EDGE_ROW_0_Left_14/VNB" "PHY_EDGE_ROW_1_Left_15/VNB"
+merge "PHY_EDGE_ROW_1_Left_15/VNB" "VSUBS"
+merge "VSUBS" "FILLER_0_22/VGND"
+merge "FILLER_0_22/VGND" "_17_/VGND"
+merge "_17_/VGND" "FILLER_2_6/VGND"
+merge "FILLER_2_6/VGND" "_18_/VGND"
+merge "_18_/VGND" "FILLER_0_12/VGND"
+merge "FILLER_0_12/VGND" "hold19/VGND"
+merge "hold19/VGND" "FILLER_0_6/VGND"
+merge "FILLER_0_6/VGND" "FILLER_0_9/VGND"
+merge "FILLER_0_9/VGND" "FILLER_1_6/VGND"
+merge "FILLER_1_6/VGND" "PHY_EDGE_ROW_2_Left_16/VGND"
+merge "PHY_EDGE_ROW_2_Left_16/VGND" "FILLER_2_3/VGND"
+merge "FILLER_2_3/VGND" "FILLER_0_3/VGND"
+merge "FILLER_0_3/VGND" "FILLER_1_3/VGND"
+merge "FILLER_1_3/VGND" "PHY_EDGE_ROW_0_Left_14/VGND"
+merge "PHY_EDGE_ROW_0_Left_14/VGND" "PHY_EDGE_ROW_1_Left_15/VGND"
+merge "PHY_EDGE_ROW_1_Left_15/VGND" "VGND"
+merge "PHY_EDGE_ROW_13_Right_13/VPWR" "PHY_EDGE_ROW_13_Right_13/VPB" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "PHY_EDGE_ROW_13_Right_13/VPB" "FILLER_13_81/VPWR"
+merge "FILLER_13_81/VPWR" "FILLER_13_81/VPB"
+merge "FILLER_13_81/VPB" "PHY_EDGE_ROW_12_Right_12/VPWR"
+merge "PHY_EDGE_ROW_12_Right_12/VPWR" "FILLER_13_78/VPWR"
+merge "FILLER_13_78/VPWR" "FILLER_13_78/VPB"
+merge "FILLER_13_78/VPB" "FILLER_13_75/VPWR"
+merge "FILLER_13_75/VPWR" "FILLER_13_75/VPB"
+merge "FILLER_13_75/VPB" "FILLER_13_72/VPWR"
+merge "FILLER_13_72/VPWR" "FILLER_13_72/VPB"
+merge "FILLER_13_72/VPB" "FILLER_13_69/VPWR"
+merge "FILLER_13_69/VPWR" "FILLER_13_69/VPB"
+merge "FILLER_13_69/VPB" "FILLER_13_66/VPWR"
+merge "FILLER_13_66/VPWR" "FILLER_13_66/VPB"
+merge "FILLER_13_66/VPB" "hold18/VPWR"
+merge "hold18/VPWR" "hold13/VPWR"
+merge "hold13/VPWR" "FILLER_13_63/VPWR"
+merge "FILLER_13_63/VPWR" "FILLER_13_63/VPB"
+merge "FILLER_13_63/VPB" "TAP_TAPCELL_ROW_13_43/VPWR"
+merge "TAP_TAPCELL_ROW_13_43/VPWR" "FILLER_13_60/VPWR"
+merge "FILLER_13_60/VPWR" "FILLER_13_60/VPB"
+merge "FILLER_13_60/VPB" "FILLER_13_57/VPWR"
+merge "FILLER_13_57/VPWR" "FILLER_13_57/VPB"
+merge "FILLER_13_57/VPB" "FILLER_13_53/VPWR"
+merge "FILLER_13_53/VPWR" "FILLER_13_53/VPB"
+merge "FILLER_13_53/VPB" "FILLER_13_50/VPWR"
+merge "FILLER_13_50/VPWR" "FILLER_13_50/VPB"
+merge "FILLER_13_50/VPB" "hold16/VPWR"
+merge "hold16/VPWR" "FILLER_12_58/VPWR"
+merge "FILLER_12_58/VPWR" "FILLER_12_55/VPWR"
+merge "FILLER_12_55/VPWR" "FILLER_12_52/VPWR"
+merge "FILLER_12_52/VPWR" "FILLER_12_49/VPWR"
+merge "FILLER_12_49/VPWR" "FILLER_13_47/VPWR"
+merge "FILLER_13_47/VPWR" "FILLER_13_47/VPB"
+merge "FILLER_13_47/VPB" "FILLER_13_44/VPWR"
+merge "FILLER_13_44/VPWR" "FILLER_13_44/VPB"
+merge "FILLER_13_44/VPB" "FILLER_13_41/VPWR"
+merge "FILLER_13_41/VPWR" "FILLER_13_41/VPB"
+merge "FILLER_13_41/VPB" "FILLER_13_38/VPWR"
+merge "FILLER_13_38/VPWR" "FILLER_13_38/VPB"
+merge "FILLER_13_38/VPB" "FILLER_13_35/VPWR"
+merge "FILLER_13_35/VPWR" "FILLER_13_35/VPB"
+merge "FILLER_13_35/VPB" "FILLER_12_46/VPWR"
+merge "FILLER_12_46/VPWR" "FILLER_12_43/VPWR"
+merge "FILLER_12_43/VPWR" "FILLER_12_40/VPWR"
+merge "FILLER_12_40/VPWR" "FILLER_12_37/VPWR"
+merge "FILLER_12_37/VPWR" "TAP_TAPCELL_ROW_13_42/VPWR"
+merge "TAP_TAPCELL_ROW_13_42/VPWR" "FILLER_13_32/VPWR"
+merge "FILLER_13_32/VPWR" "FILLER_13_32/VPB"
+merge "FILLER_13_32/VPB" "FILLER_13_29/VPWR"
+merge "FILLER_13_29/VPWR" "FILLER_13_29/VPB"
+merge "FILLER_13_29/VPB" "FILLER_13_27/VPWR"
+merge "FILLER_13_27/VPWR" "FILLER_13_27/VPB"
+merge "FILLER_13_27/VPB" "FILLER_13_24/VPWR"
+merge "FILLER_13_24/VPWR" "FILLER_13_24/VPB"
+merge "FILLER_13_24/VPB" "FILLER_13_21/VPWR"
+merge "FILLER_13_21/VPWR" "FILLER_13_21/VPB"
+merge "FILLER_13_21/VPB" "hold6/VPWR"
+merge "hold6/VPWR" "FILLER_13_9/VPB"
+merge "FILLER_13_9/VPB" "FILLER_13_6/VPB"
+merge "FILLER_13_6/VPB" "FILLER_13_18/VPB"
+merge "FILLER_13_18/VPB" "FILLER_13_15/VPB"
+merge "FILLER_13_15/VPB" "FILLER_13_12/VPB"
+merge "FILLER_13_12/VPB" "PHY_EDGE_ROW_13_Left_27/VPB"
+merge "PHY_EDGE_ROW_13_Left_27/VPB" "FILLER_13_3/VPB"
+merge "FILLER_13_3/VPB" "hold18/VPB"
+merge "hold18/VPB" "PHY_EDGE_ROW_12_Right_12/VPB"
+merge "PHY_EDGE_ROW_12_Right_12/VPB" "hold13/VPB"
+merge "hold13/VPB" "hold16/VPB"
+merge "hold16/VPB" "FILLER_12_58/VPB"
+merge "FILLER_12_58/VPB" "FILLER_12_55/VPB"
+merge "FILLER_12_55/VPB" "FILLER_12_52/VPB"
+merge "FILLER_12_52/VPB" "FILLER_12_49/VPB"
+merge "FILLER_12_49/VPB" "FILLER_12_46/VPB"
+merge "FILLER_12_46/VPB" "FILLER_12_43/VPB"
+merge "FILLER_12_43/VPB" "hold6/VPB"
+merge "hold6/VPB" "FILLER_12_40/VPB"
+merge "FILLER_12_40/VPB" "FILLER_12_37/VPB"
+merge "FILLER_12_37/VPB" "TAP_TAPCELL_ROW_12_41/VPWR"
+merge "TAP_TAPCELL_ROW_12_41/VPWR" "FILLER_12_27/VPB"
+merge "FILLER_12_27/VPB" "FILLER_12_24/VPB"
+merge "FILLER_12_24/VPB" "FILLER_12_21/VPB"
+merge "FILLER_12_21/VPB" "hold11/VPB"
+merge "hold11/VPB" "FILLER_12_9/VPB"
+merge "FILLER_12_9/VPB" "FILLER_12_12/VPB"
+merge "FILLER_12_12/VPB" "FILLER_12_6/VPB"
+merge "FILLER_12_6/VPB" "PHY_EDGE_ROW_12_Left_26/VPB"
+merge "PHY_EDGE_ROW_12_Left_26/VPB" "FILLER_12_3/VPB"
+merge "FILLER_12_3/VPB" "FILLER_12_27/VPWR"
+merge "FILLER_12_27/VPWR" "FILLER_12_24/VPWR"
+merge "FILLER_12_24/VPWR" "FILLER_12_21/VPWR"
+merge "FILLER_12_21/VPWR" "FILLER_13_9/VPWR"
+merge "FILLER_13_9/VPWR" "FILLER_13_6/VPWR"
+merge "FILLER_13_6/VPWR" "FILLER_13_18/VPWR"
+merge "FILLER_13_18/VPWR" "FILLER_13_15/VPWR"
+merge "FILLER_13_15/VPWR" "FILLER_13_12/VPWR"
+merge "FILLER_13_12/VPWR" "hold11/VPWR"
+merge "hold11/VPWR" "FILLER_12_9/VPWR"
+merge "FILLER_12_9/VPWR" "FILLER_12_6/VPWR"
+merge "FILLER_12_6/VPWR" "FILLER_12_12/VPWR"
+merge "FILLER_12_12/VPWR" "PHY_EDGE_ROW_13_Left_27/VPWR"
+merge "PHY_EDGE_ROW_13_Left_27/VPWR" "FILLER_13_3/VPWR"
+merge "FILLER_13_3/VPWR" "PHY_EDGE_ROW_12_Left_26/VPWR"
+merge "PHY_EDGE_ROW_12_Left_26/VPWR" "FILLER_12_3/VPWR"
+merge "FILLER_12_3/VPWR" "PHY_EDGE_ROW_11_Right_11/VPWR"
+merge "PHY_EDGE_ROW_11_Right_11/VPWR" "PHY_EDGE_ROW_11_Right_11/VPB"
+merge "PHY_EDGE_ROW_11_Right_11/VPB" "FILLER_11_80/VPWR"
+merge "FILLER_11_80/VPWR" "FILLER_11_80/VPB"
+merge "FILLER_11_80/VPB" "PHY_EDGE_ROW_10_Right_10/VPWR"
+merge "PHY_EDGE_ROW_10_Right_10/VPWR" "PHY_EDGE_ROW_10_Right_10/VPB"
+merge "PHY_EDGE_ROW_10_Right_10/VPB" "FILLER_11_77/VPWR"
+merge "FILLER_11_77/VPWR" "FILLER_11_77/VPB"
+merge "FILLER_11_77/VPB" "hold10/VPWR"
+merge "hold10/VPWR" "hold10/VPB"
+merge "hold10/VPB" "_05_/VPWR"
+merge "_05_/VPWR" "_05_/VPB"
+merge "_05_/VPB" "TAP_TAPCELL_ROW_11_40/VPWR"
+merge "TAP_TAPCELL_ROW_11_40/VPWR" "FILLER_11_53/VPWR"
+merge "FILLER_11_53/VPWR" "FILLER_11_53/VPB"
+merge "FILLER_11_53/VPB" "FILLER_11_50/VPWR"
+merge "FILLER_11_50/VPWR" "FILLER_11_50/VPB"
+merge "FILLER_11_50/VPB" "_07_/VPWR"
+merge "_07_/VPWR" "_07_/VPB"
+merge "_07_/VPB" "FILLER_10_52/VPWR"
+merge "FILLER_10_52/VPWR" "FILLER_10_52/VPB"
+merge "FILLER_10_52/VPB" "FILLER_10_49/VPWR"
+merge "FILLER_10_49/VPWR" "FILLER_11_47/VPWR"
+merge "FILLER_11_47/VPWR" "FILLER_11_47/VPB"
+merge "FILLER_11_47/VPB" "FILLER_11_44/VPWR"
+merge "FILLER_11_44/VPWR" "FILLER_11_44/VPB"
+merge "FILLER_11_44/VPB" "FILLER_11_41/VPWR"
+merge "FILLER_11_41/VPWR" "FILLER_11_41/VPB"
+merge "FILLER_11_41/VPB" "FILLER_11_38/VPWR"
+merge "FILLER_11_38/VPWR" "FILLER_11_38/VPB"
+merge "FILLER_11_38/VPB" "FILLER_11_35/VPWR"
+merge "FILLER_11_35/VPWR" "FILLER_11_35/VPB"
+merge "FILLER_11_35/VPB" "FILLER_10_49/VPB"
+merge "FILLER_10_49/VPB" "hold14/VPWR"
+merge "hold14/VPWR" "hold14/VPB"
+merge "hold14/VPB" "hold7/VPWR"
+merge "hold7/VPWR" "hold7/VPB"
+merge "hold7/VPB" "TAP_TAPCELL_ROW_10_39/VPWR"
+merge "TAP_TAPCELL_ROW_10_39/VPWR" "FILLER_10_32/VPB"
+merge "FILLER_10_32/VPB" "FILLER_10_29/VPB"
+merge "FILLER_10_29/VPB" "_12_/VPB"
+merge "_12_/VPB" "FILLER_11_9/VPB"
+merge "FILLER_11_9/VPB" "FILLER_11_6/VPB"
+merge "FILLER_11_6/VPB" "FILLER_11_12/VPB"
+merge "FILLER_11_12/VPB" "_10_/VPB"
+merge "_10_/VPB" "FILLER_10_6/VPB"
+merge "FILLER_10_6/VPB" "input1/VPB"
+merge "input1/VPB" "PHY_EDGE_ROW_11_Left_25/VPB"
+merge "PHY_EDGE_ROW_11_Left_25/VPB" "PHY_EDGE_ROW_10_Left_24/VPB"
+merge "PHY_EDGE_ROW_10_Left_24/VPB" "FILLER_10_3/VPB"
+merge "FILLER_10_3/VPB" "FILLER_10_32/VPWR"
+merge "FILLER_10_32/VPWR" "FILLER_10_29/VPWR"
+merge "FILLER_10_29/VPWR" "_12_/VPWR"
+merge "_12_/VPWR" "FILLER_11_9/VPWR"
+merge "FILLER_11_9/VPWR" "FILLER_11_6/VPWR"
+merge "FILLER_11_6/VPWR" "FILLER_11_12/VPWR"
+merge "FILLER_11_12/VPWR" "_10_/VPWR"
+merge "_10_/VPWR" "FILLER_10_6/VPWR"
+merge "FILLER_10_6/VPWR" "input1/VPWR"
+merge "input1/VPWR" "PHY_EDGE_ROW_11_Left_25/VPWR"
+merge "PHY_EDGE_ROW_11_Left_25/VPWR" "PHY_EDGE_ROW_10_Left_24/VPWR"
+merge "PHY_EDGE_ROW_10_Left_24/VPWR" "FILLER_10_3/VPWR"
+merge "FILLER_10_3/VPWR" "PHY_EDGE_ROW_9_Right_9/VPWR"
+merge "PHY_EDGE_ROW_9_Right_9/VPWR" "PHY_EDGE_ROW_9_Right_9/VPB"
+merge "PHY_EDGE_ROW_9_Right_9/VPB" "PHY_EDGE_ROW_8_Right_8/VPWR"
+merge "PHY_EDGE_ROW_8_Right_8/VPWR" "PHY_EDGE_ROW_8_Right_8/VPB"
+merge "PHY_EDGE_ROW_8_Right_8/VPB" "FILLER_8_80/VPWR"
+merge "FILLER_8_80/VPWR" "FILLER_8_80/VPB"
+merge "FILLER_8_80/VPB" "output3/VPWR"
+merge "output3/VPWR" "output3/VPB"
+merge "output3/VPB" "FILLER_9_77/VPWR"
+merge "FILLER_9_77/VPWR" "FILLER_9_77/VPB"
+merge "FILLER_9_77/VPB" "_06_/VPWR"
+merge "_06_/VPWR" "_06_/VPB"
+merge "_06_/VPB" "TAP_TAPCELL_ROW_9_38/VPWR"
+merge "TAP_TAPCELL_ROW_9_38/VPWR" "clkload0/VPWR"
+merge "clkload0/VPWR" "_08_/VPWR"
+merge "_08_/VPWR" "_08_/VPB"
+merge "_08_/VPB" "_04_/VPWR"
+merge "_04_/VPWR" "_04_/VPB"
+merge "_04_/VPB" "FILLER_9_34/VPWR"
+merge "FILLER_9_34/VPWR" "clkload0/VPB"
+merge "clkload0/VPB" "FILLER_9_34/VPB"
+merge "FILLER_9_34/VPB" "_14_/VPWR"
+merge "_14_/VPWR" "_14_/VPB"
+merge "_14_/VPB" "TAP_TAPCELL_ROW_8_37/VPWR"
+merge "TAP_TAPCELL_ROW_8_37/VPWR" "FILLER_8_25/VPB"
+merge "FILLER_8_25/VPB" "hold21/VPB"
+merge "hold21/VPB" "_11_/VPB"
+merge "_11_/VPB" "_09_/VPB"
+merge "_09_/VPB" "PHY_EDGE_ROW_9_Left_23/VPB"
+merge "PHY_EDGE_ROW_9_Left_23/VPB" "FILLER_9_3/VPB"
+merge "FILLER_9_3/VPB" "PHY_EDGE_ROW_8_Left_22/VPB"
+merge "PHY_EDGE_ROW_8_Left_22/VPB" "FILLER_8_3/VPB"
+merge "FILLER_8_3/VPB" "FILLER_8_25/VPWR"
+merge "FILLER_8_25/VPWR" "hold21/VPWR"
+merge "hold21/VPWR" "_11_/VPWR"
+merge "_11_/VPWR" "_09_/VPWR"
+merge "_09_/VPWR" "PHY_EDGE_ROW_9_Left_23/VPWR"
+merge "PHY_EDGE_ROW_9_Left_23/VPWR" "FILLER_9_3/VPWR"
+merge "FILLER_9_3/VPWR" "PHY_EDGE_ROW_8_Left_22/VPWR"
+merge "PHY_EDGE_ROW_8_Left_22/VPWR" "FILLER_8_3/VPWR"
+merge "FILLER_8_3/VPWR" "PHY_EDGE_ROW_7_Right_7/VPWR"
+merge "PHY_EDGE_ROW_7_Right_7/VPWR" "PHY_EDGE_ROW_7_Right_7/VPB"
+merge "PHY_EDGE_ROW_7_Right_7/VPB" "PHY_EDGE_ROW_6_Right_6/VPB"
+merge "PHY_EDGE_ROW_6_Right_6/VPB" "FILLER_7_81/VPB"
+merge "FILLER_7_81/VPB" "PHY_EDGE_ROW_6_Right_6/VPWR"
+merge "PHY_EDGE_ROW_6_Right_6/VPWR" "FILLER_7_81/VPWR"
+merge "FILLER_7_81/VPWR" "hold8/VPWR"
+merge "hold8/VPWR" "hold8/VPB"
+merge "hold8/VPB" "fanout6/VPWR"
+merge "fanout6/VPWR" "fanout6/VPB"
+merge "fanout6/VPB" "_03_/VPWR"
+merge "_03_/VPWR" "_03_/VPB"
+merge "_03_/VPB" "_02_/VPWR"
+merge "_02_/VPWR" "_02_/VPB"
+merge "_02_/VPB" "TAP_TAPCELL_ROW_7_36/VPWR"
+merge "TAP_TAPCELL_ROW_7_36/VPWR" "hold23/VPWR"
+merge "hold23/VPWR" "hold23/VPB"
+merge "hold23/VPB" "FILLER_6_45/VPWR"
+merge "FILLER_6_45/VPWR" "FILLER_6_45/VPB"
+merge "FILLER_6_45/VPB" "hold4/VPWR"
+merge "hold4/VPWR" "hold4/VPB"
+merge "hold4/VPB" "clkbuf_0_clk/VPWR"
+merge "clkbuf_0_clk/VPWR" "clkbuf_0_clk/VPB"
+merge "clkbuf_0_clk/VPB" "FILLER_7_35/VPWR"
+merge "FILLER_7_35/VPWR" "FILLER_7_35/VPB"
+merge "FILLER_7_35/VPB" "hold15/VPWR"
+merge "hold15/VPWR" "hold15/VPB"
+merge "hold15/VPB" "TAP_TAPCELL_ROW_6_35/VPWR"
+merge "TAP_TAPCELL_ROW_6_35/VPWR" "hold22/VPB"
+merge "hold22/VPB" "_15_/VPB"
+merge "_15_/VPB" "_13_/VPB"
+merge "_13_/VPB" "FILLER_7_6/VPB"
+merge "FILLER_7_6/VPB" "FILLER_6_6/VPB"
+merge "FILLER_6_6/VPB" "PHY_EDGE_ROW_7_Left_21/VPB"
+merge "PHY_EDGE_ROW_7_Left_21/VPB" "PHY_EDGE_ROW_6_Left_20/VPB"
+merge "PHY_EDGE_ROW_6_Left_20/VPB" "FILLER_7_3/VPB"
+merge "FILLER_7_3/VPB" "FILLER_6_3/VPB"
+merge "FILLER_6_3/VPB" "hold22/VPWR"
+merge "hold22/VPWR" "_15_/VPWR"
+merge "_15_/VPWR" "_13_/VPWR"
+merge "_13_/VPWR" "FILLER_7_6/VPWR"
+merge "FILLER_7_6/VPWR" "FILLER_6_6/VPWR"
+merge "FILLER_6_6/VPWR" "PHY_EDGE_ROW_7_Left_21/VPWR"
+merge "PHY_EDGE_ROW_7_Left_21/VPWR" "PHY_EDGE_ROW_6_Left_20/VPWR"
+merge "PHY_EDGE_ROW_6_Left_20/VPWR" "FILLER_7_3/VPWR"
+merge "FILLER_7_3/VPWR" "FILLER_6_3/VPWR"
+merge "FILLER_6_3/VPWR" "PHY_EDGE_ROW_5_Right_5/VPWR"
+merge "PHY_EDGE_ROW_5_Right_5/VPWR" "PHY_EDGE_ROW_5_Right_5/VPB"
+merge "PHY_EDGE_ROW_5_Right_5/VPB" "PHY_EDGE_ROW_4_Right_4/VPWR"
+merge "PHY_EDGE_ROW_4_Right_4/VPWR" "PHY_EDGE_ROW_4_Right_4/VPB"
+merge "PHY_EDGE_ROW_4_Right_4/VPB" "input2/VPWR"
+merge "input2/VPWR" "input2/VPB"
+merge "input2/VPB" "PHY_EDGE_ROW_3_Right_3/VPWR"
+merge "PHY_EDGE_ROW_3_Right_3/VPWR" "PHY_EDGE_ROW_3_Right_3/VPB"
+merge "PHY_EDGE_ROW_3_Right_3/VPB" "PHY_EDGE_ROW_2_Right_2/VPWR"
+merge "PHY_EDGE_ROW_2_Right_2/VPWR" "FILLER_2_80/VPWR"
+merge "FILLER_2_80/VPWR" "fanout5/VPWR"
+merge "fanout5/VPWR" "fanout5/VPB"
+merge "fanout5/VPB" "FILLER_3_77/VPWR"
+merge "FILLER_3_77/VPWR" "FILLER_3_77/VPB"
+merge "FILLER_3_77/VPB" "FILLER_2_77/VPWR"
+merge "FILLER_2_77/VPWR" "clkbuf_1_1__f_clk/VPWR"
+merge "clkbuf_1_1__f_clk/VPWR" "clkbuf_1_1__f_clk/VPB"
+merge "clkbuf_1_1__f_clk/VPB" "fanout4/VPWR"
+merge "fanout4/VPWR" "fanout4/VPB"
+merge "fanout4/VPB" "TAP_TAPCELL_ROW_5_34/VPWR"
+merge "TAP_TAPCELL_ROW_5_34/VPWR" "hold20/VPWR"
+merge "hold20/VPWR" "_01_/VPWR"
+merge "_01_/VPWR" "_01_/VPB"
+merge "_01_/VPB" "_00_/VPWR"
+merge "_00_/VPWR" "_00_/VPB"
+merge "_00_/VPB" "TAP_TAPCELL_ROW_3_32/VPWR"
+merge "TAP_TAPCELL_ROW_3_32/VPWR" "_23_/VPWR"
+merge "_23_/VPWR" "hold2/VPWR"
+merge "hold2/VPWR" "hold2/VPB"
+merge "hold2/VPB" "hold12/VPWR"
+merge "hold12/VPWR" "hold12/VPB"
+merge "hold12/VPB" "FILLER_5_37/VPWR"
+merge "FILLER_5_37/VPWR" "FILLER_5_37/VPB"
+merge "FILLER_5_37/VPB" "FILLER_5_34/VPWR"
+merge "FILLER_5_34/VPWR" "hold20/VPB"
+merge "hold20/VPB" "_21_/VPWR"
+merge "_21_/VPWR" "_21_/VPB"
+merge "_21_/VPB" "_22_/VPWR"
+merge "_22_/VPWR" "FILLER_5_34/VPB"
+merge "FILLER_5_34/VPB" "_20_/VPWR"
+merge "_20_/VPWR" "_20_/VPB"
+merge "_20_/VPB" "TAP_TAPCELL_ROW_4_33/VPWR"
+merge "TAP_TAPCELL_ROW_4_33/VPWR" "clkbuf_1_0__f_clk/VPB"
+merge "clkbuf_1_0__f_clk/VPB" "FILLER_5_9/VPB"
+merge "FILLER_5_9/VPB" "FILLER_5_6/VPB"
+merge "FILLER_5_6/VPB" "FILLER_5_12/VPB"
+merge "FILLER_5_12/VPB" "_16_/VPB"
+merge "_16_/VPB" "FILLER_4_6/VPB"
+merge "FILLER_4_6/VPB" "PHY_EDGE_ROW_5_Left_19/VPB"
+merge "PHY_EDGE_ROW_5_Left_19/VPB" "FILLER_5_3/VPB"
+merge "FILLER_5_3/VPB" "PHY_EDGE_ROW_4_Left_18/VPB"
+merge "PHY_EDGE_ROW_4_Left_18/VPB" "FILLER_4_3/VPB"
+merge "FILLER_4_3/VPB" "hold3/VPWR"
+merge "hold3/VPWR" "hold9/VPB"
+merge "hold9/VPB" "_19_/VPB"
+merge "_19_/VPB" "FILLER_3_6/VPB"
+merge "FILLER_3_6/VPB" "PHY_EDGE_ROW_3_Left_17/VPB"
+merge "PHY_EDGE_ROW_3_Left_17/VPB" "FILLER_3_3/VPB"
+merge "FILLER_3_3/VPB" "PHY_EDGE_ROW_2_Right_2/VPB"
+merge "PHY_EDGE_ROW_2_Right_2/VPB" "FILLER_2_80/VPB"
+merge "FILLER_2_80/VPB" "FILLER_2_77/VPB"
+merge "FILLER_2_77/VPB" "_23_/VPB"
+merge "_23_/VPB" "hold3/VPB"
+merge "hold3/VPB" "_22_/VPB"
+merge "_22_/VPB" "TAP_TAPCELL_ROW_2_31/VPWR"
+merge "TAP_TAPCELL_ROW_2_31/VPWR" "_17_/VPB"
+merge "_17_/VPB" "FILLER_2_6/VPB"
+merge "FILLER_2_6/VPB" "PHY_EDGE_ROW_2_Left_16/VPB"
+merge "PHY_EDGE_ROW_2_Left_16/VPB" "FILLER_2_3/VPB"
+merge "FILLER_2_3/VPB" "clkbuf_1_0__f_clk/VPWR"
+merge "clkbuf_1_0__f_clk/VPWR" "FILLER_5_9/VPWR"
+merge "FILLER_5_9/VPWR" "FILLER_5_6/VPWR"
+merge "FILLER_5_6/VPWR" "FILLER_5_12/VPWR"
+merge "FILLER_5_12/VPWR" "_16_/VPWR"
+merge "_16_/VPWR" "FILLER_4_6/VPWR"
+merge "FILLER_4_6/VPWR" "hold9/VPWR"
+merge "hold9/VPWR" "_19_/VPWR"
+merge "_19_/VPWR" "FILLER_3_6/VPWR"
+merge "FILLER_3_6/VPWR" "_17_/VPWR"
+merge "_17_/VPWR" "FILLER_2_6/VPWR"
+merge "FILLER_2_6/VPWR" "PHY_EDGE_ROW_5_Left_19/VPWR"
+merge "PHY_EDGE_ROW_5_Left_19/VPWR" "FILLER_5_3/VPWR"
+merge "FILLER_5_3/VPWR" "PHY_EDGE_ROW_4_Left_18/VPWR"
+merge "PHY_EDGE_ROW_4_Left_18/VPWR" "FILLER_4_3/VPWR"
+merge "FILLER_4_3/VPWR" "PHY_EDGE_ROW_3_Left_17/VPWR"
+merge "PHY_EDGE_ROW_3_Left_17/VPWR" "FILLER_3_3/VPWR"
+merge "FILLER_3_3/VPWR" "PHY_EDGE_ROW_2_Left_16/VPWR"
+merge "PHY_EDGE_ROW_2_Left_16/VPWR" "FILLER_2_3/VPWR"
+merge "FILLER_2_3/VPWR" "FILLER_0_81/VPWR"
+merge "FILLER_0_81/VPWR" "FILLER_0_81/VPB"
+merge "FILLER_0_81/VPB" "PHY_EDGE_ROW_0_Right_0/VPWR"
+merge "PHY_EDGE_ROW_0_Right_0/VPWR" "PHY_EDGE_ROW_0_Right_0/VPB"
+merge "PHY_EDGE_ROW_0_Right_0/VPB" "PHY_EDGE_ROW_1_Right_1/VPWR"
+merge "PHY_EDGE_ROW_1_Right_1/VPWR" "PHY_EDGE_ROW_1_Right_1/VPB"
+merge "PHY_EDGE_ROW_1_Right_1/VPB" "FILLER_0_72/VPWR"
+merge "FILLER_0_72/VPWR" "FILLER_0_72/VPB"
+merge "FILLER_0_72/VPB" "FILLER_0_75/VPWR"
+merge "FILLER_0_75/VPWR" "FILLER_0_75/VPB"
+merge "FILLER_0_75/VPB" "FILLER_0_78/VPWR"
+merge "FILLER_0_78/VPWR" "FILLER_0_78/VPB"
+merge "FILLER_0_78/VPB" "FILLER_1_72/VPWR"
+merge "FILLER_1_72/VPWR" "FILLER_1_72/VPB"
+merge "FILLER_1_72/VPB" "hold5/VPB"
+merge "hold5/VPB" "hold5/VPWR"
+merge "hold5/VPWR" "FILLER_0_66/VPWR"
+merge "FILLER_0_66/VPWR" "FILLER_0_66/VPB"
+merge "FILLER_0_66/VPB" "FILLER_0_69/VPWR"
+merge "FILLER_0_69/VPWR" "FILLER_0_69/VPB"
+merge "FILLER_0_69/VPB" "FILLER_1_66/VPWR"
+merge "FILLER_1_66/VPWR" "FILLER_1_66/VPB"
+merge "FILLER_1_66/VPB" "FILLER_1_69/VPB"
+merge "FILLER_1_69/VPB" "FILLER_1_69/VPWR"
+merge "FILLER_1_69/VPWR" "FILLER_0_63/VPWR"
+merge "FILLER_0_63/VPWR" "FILLER_0_63/VPB"
+merge "FILLER_0_63/VPB" "FILLER_0_60/VPWR"
+merge "FILLER_0_60/VPWR" "FILLER_0_60/VPB"
+merge "FILLER_0_60/VPB" "FILLER_0_53/VPWR"
+merge "FILLER_0_53/VPWR" "FILLER_0_53/VPB"
+merge "FILLER_0_53/VPB" "FILLER_0_57/VPWR"
+merge "FILLER_0_57/VPWR" "FILLER_0_57/VPB"
+merge "FILLER_0_57/VPB" "FILLER_1_57/VPWR"
+merge "FILLER_1_57/VPWR" "FILLER_1_57/VPB"
+merge "FILLER_1_57/VPB" "hold1/VPB"
+merge "hold1/VPB" "TAP_TAPCELL_ROW_0_29/VPWR"
+merge "TAP_TAPCELL_ROW_0_29/VPWR" "TAP_TAPCELL_ROW_1_30/VPWR"
+merge "TAP_TAPCELL_ROW_1_30/VPWR" "hold1/VPWR"
+merge "hold1/VPWR" "FILLER_0_50/VPWR"
+merge "FILLER_0_50/VPWR" "FILLER_0_50/VPB"
+merge "FILLER_0_50/VPB" "FILLER_0_44/VPWR"
+merge "FILLER_0_44/VPWR" "FILLER_0_44/VPB"
+merge "FILLER_0_44/VPB" "FILLER_0_47/VPWR"
+merge "FILLER_0_47/VPWR" "FILLER_0_47/VPB"
+merge "FILLER_0_47/VPB" "FILLER_1_43/VPWR"
+merge "FILLER_1_43/VPWR" "FILLER_1_43/VPB"
+merge "FILLER_1_43/VPB" "FILLER_1_46/VPB"
+merge "FILLER_1_46/VPB" "hold17/VPB"
+merge "hold17/VPB" "FILLER_1_46/VPWR"
+merge "FILLER_1_46/VPWR" "hold17/VPWR"
+merge "hold17/VPWR" "FILLER_0_41/VPWR"
+merge "FILLER_0_41/VPWR" "FILLER_0_41/VPB"
+merge "FILLER_0_41/VPB" "FILLER_0_38/VPWR"
+merge "FILLER_0_38/VPWR" "FILLER_0_38/VPB"
+merge "FILLER_0_38/VPB" "FILLER_1_37/VPWR"
+merge "FILLER_1_37/VPWR" "FILLER_1_37/VPB"
+merge "FILLER_1_37/VPB" "FILLER_1_40/VPB"
+merge "FILLER_1_40/VPB" "FILLER_1_40/VPWR"
+merge "FILLER_1_40/VPWR" "FILLER_0_35/VPWR"
+merge "FILLER_0_35/VPWR" "FILLER_0_35/VPB"
+merge "FILLER_0_35/VPB" "FILLER_1_34/VPWR"
+merge "FILLER_1_34/VPWR" "FILLER_1_34/VPB"
+merge "FILLER_1_34/VPB" "FILLER_0_29/VPWR"
+merge "FILLER_0_29/VPWR" "FILLER_0_29/VPB"
+merge "FILLER_0_29/VPB" "FILLER_0_32/VPWR"
+merge "FILLER_0_32/VPWR" "FILLER_0_32/VPB"
+merge "FILLER_0_32/VPB" "FILLER_1_31/VPWR"
+merge "FILLER_1_31/VPWR" "FILLER_1_31/VPB"
+merge "FILLER_1_31/VPB" "FILLER_0_25/VPWR"
+merge "FILLER_0_25/VPWR" "FILLER_0_25/VPB"
+merge "FILLER_0_25/VPB" "FILLER_1_28/VPWR"
+merge "FILLER_1_28/VPWR" "FILLER_1_28/VPB"
+merge "FILLER_1_28/VPB" "TAP_TAPCELL_ROW_0_28/VPWR"
+merge "TAP_TAPCELL_ROW_0_28/VPWR" "FILLER_0_22/VPB"
+merge "FILLER_0_22/VPB" "_18_/VPB"
+merge "_18_/VPB" "FILLER_0_12/VPB"
+merge "FILLER_0_12/VPB" "hold19/VPB"
+merge "hold19/VPB" "FILLER_0_6/VPB"
+merge "FILLER_0_6/VPB" "FILLER_0_9/VPB"
+merge "FILLER_0_9/VPB" "FILLER_0_3/VPB"
+merge "FILLER_0_3/VPB" "FILLER_1_6/VPB"
+merge "FILLER_1_6/VPB" "FILLER_1_3/VPB"
+merge "FILLER_1_3/VPB" "PHY_EDGE_ROW_0_Left_14/VPB"
+merge "PHY_EDGE_ROW_0_Left_14/VPB" "PHY_EDGE_ROW_1_Left_15/VPB"
+merge "PHY_EDGE_ROW_1_Left_15/VPB" "FILLER_0_22/VPWR"
+merge "FILLER_0_22/VPWR" "_18_/VPWR"
+merge "_18_/VPWR" "FILLER_0_12/VPWR"
+merge "FILLER_0_12/VPWR" "hold19/VPWR"
+merge "hold19/VPWR" "FILLER_0_6/VPWR"
+merge "FILLER_0_6/VPWR" "FILLER_0_9/VPWR"
+merge "FILLER_0_9/VPWR" "FILLER_1_6/VPWR"
+merge "FILLER_1_6/VPWR" "FILLER_0_3/VPWR"
+merge "FILLER_0_3/VPWR" "FILLER_1_3/VPWR"
+merge "FILLER_1_3/VPWR" "PHY_EDGE_ROW_0_Left_14/VPWR"
+merge "PHY_EDGE_ROW_0_Left_14/VPWR" "PHY_EDGE_ROW_1_Left_15/VPWR"
+merge "PHY_EDGE_ROW_1_Left_15/VPWR" "VPWR"
+merge "hold14/A" "_13_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_13_/Q" "sr_reg\[4\]"
+merge "_12_/RESET_B" "_10_/RESET_B" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_10_/RESET_B" "_11_/RESET_B"
+merge "_11_/RESET_B" "_09_/RESET_B"
+merge "_09_/RESET_B" "fanout4/X"
+merge "fanout4/X" "_15_/RESET_B"
+merge "_15_/RESET_B" "_20_/RESET_B"
+merge "_20_/RESET_B" "_16_/RESET_B"
+merge "_16_/RESET_B" "_19_/RESET_B"
+merge "_19_/RESET_B" "_17_/RESET_B"
+merge "_17_/RESET_B" "_18_/RESET_B"
+merge "_18_/RESET_B" "net4"
+merge "output3/A" "_08_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_08_/Q" "net3"
+merge "_12_/CLK" "_10_/CLK" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_10_/CLK" "_04_/CLK"
+merge "_04_/CLK" "_11_/CLK"
+merge "_11_/CLK" "_09_/CLK"
+merge "_09_/CLK" "_15_/CLK"
+merge "_15_/CLK" "clkbuf_1_0__f_clk/X"
+merge "clkbuf_1_0__f_clk/X" "_13_/CLK"
+merge "_13_/CLK" "_21_/CLK"
+merge "_21_/CLK" "_20_/CLK"
+merge "_20_/CLK" "_16_/CLK"
+merge "_16_/CLK" "_19_/CLK"
+merge "_19_/CLK" "_17_/CLK"
+merge "_17_/CLK" "_18_/CLK"
+merge "_18_/CLK" "clknet_1_0__leaf_clk"
+merge "_02_/Q" "hold2/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold2/A" "sr_reg\[17\]"
+merge "input2/A" "nreset" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold21/X" "_13_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_13_/D" "net27"
+merge "_05_/RESET_B" "_06_/RESET_B" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_06_/RESET_B" "_04_/RESET_B"
+merge "_04_/RESET_B" "_03_/RESET_B"
+merge "_03_/RESET_B" "_02_/RESET_B"
+merge "_02_/RESET_B" "fanout5/X"
+merge "fanout5/X" "_01_/RESET_B"
+merge "_01_/RESET_B" "_00_/RESET_B"
+merge "_00_/RESET_B" "_21_/RESET_B"
+merge "_21_/RESET_B" "_23_/RESET_B"
+merge "_23_/RESET_B" "_22_/RESET_B"
+merge "_22_/RESET_B" "net5"
+merge "_07_/CLK" "_05_/CLK" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_05_/CLK" "_06_/CLK"
+merge "_06_/CLK" "clkload0/A"
+merge "clkload0/A" "_08_/CLK"
+merge "_08_/CLK" "_14_/CLK"
+merge "_14_/CLK" "_03_/CLK"
+merge "_03_/CLK" "_02_/CLK"
+merge "_02_/CLK" "clkbuf_1_1__f_clk/X"
+merge "clkbuf_1_1__f_clk/X" "_00_/CLK"
+merge "_00_/CLK" "_01_/CLK"
+merge "_01_/CLK" "_23_/CLK"
+merge "_23_/CLK" "_22_/CLK"
+merge "_22_/CLK" "clknet_1_1__leaf_clk"
+merge "hold11/A" "_10_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_10_/Q" "sr_reg\[1\]"
+merge "hold4/A" "_19_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_19_/Q" "sr_reg\[10\]"
+merge "_12_/D" "hold7/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold7/X" "net13"
+merge "hold14/X" "_14_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_14_/D" "net20"
+merge "clkbuf_0_clk/X" "clkbuf_1_1__f_clk/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "clkbuf_1_1__f_clk/A" "clkbuf_1_0__f_clk/A"
+merge "clkbuf_1_0__f_clk/A" "clknet_0_clk"
+merge "hold16/A" "_07_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_07_/Q" "sr_reg\[22\]"
+merge "hold7/A" "_11_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_11_/Q" "sr_reg\[2\]"
+merge "clkbuf_0_clk/A" "clk" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold20/A" "_00_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_00_/Q" "sr_reg\[15\]"
+merge "_00_/D" "hold5/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold5/X" "net11"
+merge "_03_/D" "hold2/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold2/X" "net8"
+merge "hold12/X" "_21_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_21_/D" "net18"
+merge "hold11/X" "_11_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_11_/D" "net17"
+merge "hold13/A" "_05_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_05_/Q" "sr_reg\[20\]"
+merge "hold13/X" "_06_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_06_/D" "net19"
+merge "hold6/A" "_09_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_09_/Q" "sr_reg\[0\]"
+merge "_07_/RESET_B" "_08_/RESET_B" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_08_/RESET_B" "_14_/RESET_B"
+merge "_14_/RESET_B" "_13_/RESET_B"
+merge "_13_/RESET_B" "fanout6/X"
+merge "fanout6/X" "fanout4/A"
+merge "fanout4/A" "fanout5/A"
+merge "fanout5/A" "net6"
+merge "input1/X" "_09_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_09_/D" "net1"
+merge "_22_/Q" "hold1/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold1/A" "sr_reg\[13\]"
+merge "_22_/D" "hold17/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold17/X" "net23"
+merge "hold9/X" "_17_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_17_/D" "net15"
+merge "_21_/Q" "hold17/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold17/A" "sr_reg\[12\]"
+merge "_16_/Q" "hold9/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold9/A" "sr_reg\[7\]"
+merge "hold10/X" "_05_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_05_/D" "net16"
+merge "hold3/X" "_18_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_18_/D" "net9"
+merge "hold18/A" "_06_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_06_/Q" "sr_reg\[21\]"
+merge "_18_/Q" "hold19/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold19/A" "sr_reg\[9\]"
+merge "hold12/A" "_20_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_20_/Q" "sr_reg\[11\]"
+merge "hold23/A" "_03_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_03_/Q" "sr_reg\[18\]"
+merge "hold1/X" "_23_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_23_/D" "net7"
+merge "_19_/D" "hold19/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold19/X" "net25"
+merge "output3/X" "sr_out" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold15/X" "_15_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_15_/D" "net21"
+merge "hold4/X" "_20_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_20_/D" "net10"
+merge "_12_/Q" "hold21/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold21/A" "sr_reg\[3\]"
+merge "hold16/X" "_08_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_08_/D" "net22"
+merge "hold6/X" "_10_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_10_/D" "net12"
+merge "_14_/Q" "hold15/A" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold15/A" "sr_reg\[5\]"
+merge "hold18/X" "_07_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_07_/D" "net24"
+merge "hold20/X" "_01_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_01_/D" "net26"
+merge "hold8/X" "_02_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_02_/D" "net14"
+merge "_04_/D" "hold23/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "hold23/X" "net29"
+merge "hold22/X" "_16_/D" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_16_/D" "net28"
+merge "hold5/A" "_23_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_23_/Q" "sr_reg\[14\]"
+merge "input1/A" "D_in" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "fanout6/A" "input2/X" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "input2/X" "net2"
+merge "hold8/A" "_01_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_01_/Q" "sr_reg\[16\]"
+merge "hold3/A" "_17_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_17_/Q" "sr_reg\[8\]"
+merge "hold10/A" "_04_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_04_/Q" "sr_reg\[19\]"
+merge "hold22/A" "_15_/Q" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "_15_/Q" "sr_reg\[6\]"

@@ -1,0 +1,39 @@
+{
+   "creator": "Yosys 0.57 (git sha1 3aca86049, g++ 13.3.0-6ubuntu2~24.04 -fPIC -O3)",
+   "invocation": "stat -json -liberty /foss/designs/digital/runs/RUN_2025-11-26_04-50-00/tmp/c112132f6e1f4d3582b79977b22c3c7f.lib ",
+   "modules": {
+      "\\shift_reg": {
+         "num_wires":         5,
+         "num_wire_bits":     28,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 28,
+         "num_ports":         4,
+         "num_port_bits":     4,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         24,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_DFF_PN0_": 24
+         }
+      }
+   },
+      "design": {
+         "num_wires":         5,
+         "num_wire_bits":     28,
+         "num_pub_wires":     5,
+         "num_pub_wire_bits": 28,
+         "num_ports":         4,
+         "num_port_bits":     4,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         24,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_DFF_PN0_": 24
+         }
+      }
+}
+

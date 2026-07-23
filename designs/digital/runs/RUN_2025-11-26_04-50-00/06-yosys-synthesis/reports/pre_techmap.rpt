@@ -1,0 +1,17 @@
+87. Printing statistics.
+
+=== shift_reg ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       28 wire bits
+        5 public wires
+       28 public wire bits
+        4 ports
+        4 port bits
+       24 cells
+       24   $_DFF_PN0_
+
+   Area for cell type $_DFF_PN0_ is unknown!
+

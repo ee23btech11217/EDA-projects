@@ -1,0 +1,67 @@
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.param L=0.26u W=10u Ccomp=1f Wp=10u Lp=0.13u
+
+Vdd vdd 0 1.2
+Vbias1 vbias1 0 0.35
+Vbias2 vbias2 0 0.35
+Vinp vinp 0 DC 0.6 AC 0.5 PULSE(0.595 0.605 100n 1n 1n 500n 1u)
+Vinn vinn 0 DC 0.6 AC 0.5 180 PULSE(0.605 0.595 100n 1n 1n 500n 1u)
+
+xpm1 outp outp vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+xpm2 outn outp vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+x1 outp vinp tail 0 sg13_lv_nmos w={W} l={L}
+x2 outn vinn tail 0 sg13_lv_nmos w={W} l={L}
+xtail tail vbias1 0 0 sg13_lv_nmos w={W} l={L}
+xsfp sf_out outn vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+xload sf_out vbias2 0 0 sg13_lv_nmos w={W} l={L}
+cc outn sf_out {Ccomp}
+cl sf_out 0 10p
+
+.control
+    * Define Sweep Vector: Ln from 0.26u to 5u
+    compose l_vec start=0.2u stop=1u step=0.1u
+    let n_pts = length(l_vec)
+    let gain_vec = unitvec(n_pts)
+    let sr_vec = unitvec(n_pts)
+    let idx = 0
+
+    echo "--------------------------------------------------------"
+    echo "SWEEP: Ln (um) | DC Gain (dB) | Slew Rate (V/us)"
+    echo "--------------------------------------------------------"
+
+    while idx < n_pts
+        let val_ln = l_vec[idx]
+        let val_lp = val_ln / 2
+
+        * Alter Internal Device Lengths directly
+        * Note: Accessing internal device 'nsg13_lv_nmos' inside subcircuits
+        alter @n.x1.nsg13_lv_nmos[l] = $&val_ln
+        alter @n.x2.nsg13_lv_nmos[l] = $&val_ln
+        alter @n.xtail.nsg13_lv_nmos[l] = $&val_ln
+        alter @n.xload.nsg13_lv_nmos[l] = $&val_ln
+        
+        alter @n.xpm1.nsg13_lv_pmos[l] = $&val_lp
+        alter @n.xpm2.nsg13_lv_pmos[l] = $&val_lp
+        alter @n.xsfp.nsg13_lv_pmos[l] = $&val_lp
+
+        * --- AC Analysis for Gain ---
+        ac dec 10 1 1e9
+        meas ac m_gain MAX vdb(sf_out)
+        let gain_vec[idx] = m_gain
+
+        * --- Transient Analysis for Slew Rate ---
+        tran 10n 2.2u
+        let dv_dt = deriv(v(sf_out))
+        meas tran m_sr MAX dv_dt
+        let sr_vec[idx] = m_sr
+        
+        print val_ln m_gain m_sr
+
+        let idx = idx + 1
+    end
+
+    * Plotting
+    plot gain_vec vs l_vec title 'DC Gain vs Channel Length (Ln)' xlabel 'Ln (m)' ylabel 'Gain (dB)'
+    plot sr_vec vs l_vec title 'Slew Rate vs Channel Length (Ln)' xlabel 'Ln (m)' ylabel 'SR (V/s)'
+.endc
+.end

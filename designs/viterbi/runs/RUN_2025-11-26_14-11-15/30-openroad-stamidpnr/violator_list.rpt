@@ -1,0 +1,30 @@
+
+===========================================================================
+Violator List
+============================================================================
+[hold in-reg] seq_ready -> _4316_/D : -1.324869
+[hold in-reg] Rx[2] -> _4409_/D : -1.099936
+[hold in-reg] Rx[2] -> _4415_/D : -1.091554
+[hold in-reg] Rx[1] -> _4411_/D : -1.091065
+[hold in-reg] Rx[2] -> _4414_/D : -1.088909
+[hold in-reg] Rx[2] -> _4413_/D : -1.088521
+[hold in-reg] Rx[1] -> _4405_/D : -1.074814
+[hold in-reg] seq_ready -> _4310_/D : -1.068115
+[hold in-reg] Rx[1] -> _4407_/D : -1.034486
+[hold in-reg] Rx[2] -> _4410_/D : -1.030590
+[hold in-reg] Rx[0] -> _4406_/D : -1.027584
+[hold in-reg] Rx[1] -> _4408_/D : -1.016683
+[hold in-reg] Rx[2] -> _4412_/D : -1.011026
+[hold in-reg] Rx[2] -> _4404_/D : -0.950419
+[hold in-reg] Rx[2] -> _4416_/D : -0.770130
+[hold in-reg] seq_ready -> _4615_/D : -0.764383
+[hold in-reg] seq_ready -> _4645_/D : -0.763122
+[hold in-reg] seq_ready -> _4614_/D : -0.761522
+[hold in-reg] seq_ready -> _4644_/D : -0.760882
+[hold in-reg] seq_ready -> _4633_/D : -0.758708
+Writing metric timing__hold_vio__count__corner:nom_tt_025C_1v80: 20
+Writing metric timing__hold_r2r__ws__corner:nom_tt_025C_1v80: 0.286422
+Writing metric timing__hold_r2r_vio__count__corner:nom_tt_025C_1v80: 0
+Writing metric timing__setup_vio__count__corner:nom_tt_025C_1v80: 0
+Writing metric timing__setup_r2r__ws__corner:nom_tt_025C_1v80: 0.201177
+Writing metric timing__setup_r2r_vio__count__corner:nom_tt_025C_1v80: 0

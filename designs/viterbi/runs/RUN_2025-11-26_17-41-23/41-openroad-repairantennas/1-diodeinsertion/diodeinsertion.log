@@ -1,0 +1,157 @@
+Reading OpenROAD database at '/foss/designs/viterbi/runs/RUN_2025-11-26_17-41-23/38-openroad-globalrouting/bVITERBI_322.odb'…
+Reading library file at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading design constraints file at '/usr/local/lib/python3.12/dist-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clock…
+[INFO] Setting output delay to: 4.0
+[INFO] Setting input delay to: 4.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to met1. 
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to met5. 
+-congestion_iterations 50 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0019] Found 58 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 16
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0004] Blockages: 4901
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      31940         15311          52.06%
+met2       Vertical        24261         15728          35.17%
+met3       Horizontal      15970         10855          32.03%
+met4       Vertical         9770          6094          37.63%
+met5       Horizontal       3194          1482          53.60%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0197] Via related to pin nodes: 16947
+[INFO GRT-0198] Via related Steiner nodes: 462
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 21324
+[INFO GRT-0112] Final usage 3D: 76396
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             15311          5709           37.29%             0 /  0 /  0
+met2             15728          5804           36.90%             0 /  0 /  0
+met3             10855           588            5.42%             0 /  0 /  0
+met4              6094           323            5.30%             0 /  0 /  0
+met5              1482             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            49470         12424           25.11%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 136661 um
+[INFO GRT-0014] Routed nets: 2995
+[INFO GRT-0006] Repairing antennas, iteration 1.
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0012] Found 5 antenna violations.
+[INFO GRT-0015] Inserted 5 diodes.
+[INFO GRT-0009] rerouting 802 nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 16
+[INFO GRT-0006] Repairing antennas, iteration 2.
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0012] Found 0 antenna violations.
+Placement Analysis
+---------------------------------
+total displacement          0.0 u
+average displacement        0.0 u
+max displacement            0.0 u
+original HPWL           75798.0 u
+legalized HPWL          75800.8 u
+delta HPWL                    0 %
+
+[INFO DPL-0020] Mirrored 1241 instances
+[INFO DPL-0021] HPWL before           75800.8 u
+[INFO DPL-0022] HPWL after            73612.0 u
+[INFO DPL-0023] HPWL delta               -2.9 %
+-congestion_iterations 50 -verbose
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0019] Found 58 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 16
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0043] No OR_DEFAULT vias defined.
+[INFO GRT-0004] Blockages: 4901
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      31940         15311          52.06%
+met2       Vertical        24261         15728          35.17%
+met3       Horizontal      15970         10855          32.03%
+met4       Vertical         9770          6094          37.63%
+met5       Horizontal       3194          1482          53.60%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0197] Via related to pin nodes: 16953
+[INFO GRT-0198] Via related Steiner nodes: 467
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 21337
+[INFO GRT-0112] Final usage 3D: 76439
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             15311          5730           37.42%             0 /  0 /  0
+met2             15728          5819           37.00%             0 /  0 /  0
+met3             10855           569            5.24%             0 /  0 /  0
+met4              6094           310            5.09%             0 /  0 /  0
+met5              1482             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            49470         12428           25.12%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 136709 um
+[INFO GRT-0014] Routed nets: 2995
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               192     720.69
+  Tap cell                                980    1226.18
+  Antenna cell                              5      12.51
+  Buffer                                    4      15.01
+  Clock buffer                             70     960.92
+  Timing Repair Buffer                    435    3369.48
+  Inverter                                429    1610.29
+  Clock inverter                           38     374.11
+  Sequential cell                         340    8647.04
+  Multi-Input combinational cell         1724   14032.21
+  Total                                  4217   30968.45
+Writing OpenROAD database to '/foss/designs/viterbi/runs/RUN_2025-11-26_17-41-23/41-openroad-repairantennas/1-diodeinsertion/bVITERBI_322.odb'…
+Writing layout to '/foss/designs/viterbi/runs/RUN_2025-11-26_17-41-23/41-openroad-repairantennas/1-diodeinsertion/bVITERBI_322.def'…

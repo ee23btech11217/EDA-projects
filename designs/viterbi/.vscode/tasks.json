@@ -1,0 +1,61 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compile with Icarus (iverilog)",
+      "type": "shell",
+      "command": "iverilog -o sim tb.sv ${input:iverilogModules}",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run simulation (vvp sim)",
+      "type": "shell",
+      "command": "vvp sim",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Open waveform (gtkwave decoder_tb.vcd)",
+      "type": "shell",
+      "command": "gtkwave decoder_tb.vcd",
+      "presentation": {
+        "echo": true,
+        "reveal": "silent",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run full simulation",
+      "dependsOn": [
+        "Compile with Icarus (iverilog)",
+        "Run simulation (vvp sim)",
+        "Open waveform (gtkwave decoder_tb.vcd)"
+      ],
+      "dependsOrder": "sequence",
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "panel": "shared"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "iverilogModules",
+      "type": "promptString",
+      "description": "List additional Verilog sources for iverilog (separated by spaces)",
+      "default": "decoder.v acs.v bmu.v tbu.v TOP.v"
+    }
+  ]
+}

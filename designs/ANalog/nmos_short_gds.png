@@ -1,0 +1,400 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%%Creator: ngspice
+%%BoundingBox: 22 22 594 612
+/Re-encode { % inFont outFont encoding | -
+   /MyEncoding exch def
+      exch findfont
+      dup length dict
+      begin
+         {def} forall
+         /Encoding MyEncoding def
+         currentdict
+      end
+      definefont
+} def
+/Helvetica /HelveticaLatin1 ISOLatin1Encoding Re-encode
+1 1 scale
+/HelveticaLatin1 findfont 10 scalefont setfont
+
+[] 0 setdash
+[1 2] 0 setdash
+[] 0 setdash
+243 66 moveto
+0 rotate
+(v(nd)) show
+-0 rotate
+[1 2] 0 setdash
+[] 0 setdash
+54 596 moveto
+0 rotate
+(dc2: * title nmos id - vgs and gm - vgs) show
+-0 rotate
+[1 2] 0 setdash
+[] 0 setdash
+newpath
+90 104 moveto
+90 549 lineto
+1.000000 setlinewidth
+stroke
+[1 2] 0 setdash
+[] 0 setdash
+81 87 moveto
+0 rotate
+(0.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+129 104 moveto
+129 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+120 87 moveto
+0 rotate
+(0.1) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+168 104 moveto
+168 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+159 87 moveto
+0 rotate
+(0.2) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+207 104 moveto
+207 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+198 87 moveto
+0 rotate
+(0.3) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+246 104 moveto
+246 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+237 87 moveto
+0 rotate
+(0.4) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+285 104 moveto
+285 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+276 87 moveto
+0 rotate
+(0.5) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+324 104 moveto
+324 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+315 87 moveto
+0 rotate
+(0.6) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+363 104 moveto
+363 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+354 87 moveto
+0 rotate
+(0.7) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+402 104 moveto
+402 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+393 87 moveto
+0 rotate
+(0.8) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+441 104 moveto
+441 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+432 87 moveto
+0 rotate
+(0.9) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+480 104 moveto
+480 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+471 87 moveto
+0 rotate
+(1.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+519 104 moveto
+519 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+510 87 moveto
+0 rotate
+(1.1) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+558 104 moveto
+558 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+549 87 moveto
+0 rotate
+(1.2) show
+-0 rotate
+[1 2] 0 setdash
+[] 0 setdash
+382 66 moveto
+0 rotate
+(V) show
+-0 rotate
+[1 2] 0 setdash
+[] 0 setdash
+newpath
+90 104 moveto
+558 104 lineto
+1.000000 setlinewidth
+stroke
+[1 2] 0 setdash
+[] 0 setdash
+70 101 moveto
+0 rotate
+(0.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+90 193 moveto
+558 193 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+58 190 moveto
+0 rotate
+(100.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+90 282 moveto
+558 282 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+58 279 moveto
+0 rotate
+(200.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+90 371 moveto
+558 371 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+58 368 moveto
+0 rotate
+(300.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+90 460 moveto
+558 460 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+58 457 moveto
+0 rotate
+(400.0) show
+-0 rotate
+[1 2] 0 setdash
+newpath
+90 549 moveto
+558 549 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+58 546 moveto
+0 rotate
+(500.0) show
+-0 rotate
+[1 2] 0 setdash
+[] 0 setdash
+54 582 moveto
+0 rotate
+(k     ) show
+-0 rotate
+[1 2] 0 setdash
+[7 7] 0 setdash
+newpath
+282 586 moveto
+305 586 lineto
+1.000000 setlinewidth
+stroke
+[] 0 setdash
+311 582 moveto
+0 rotate
+(rds) show
+-0 rotate
+[7 7] 0 setdash
+newpath
+90 117 moveto
+98 121 lineto
+1.000000 setlinewidth
+106 127 lineto
+1.000000 setlinewidth
+110 131 lineto
+1.000000 setlinewidth
+113 137 lineto
+1.000000 setlinewidth
+117 144 lineto
+1.000000 setlinewidth
+121 154 lineto
+1.000000 setlinewidth
+125 166 lineto
+1.000000 setlinewidth
+129 181 lineto
+1.000000 setlinewidth
+133 198 lineto
+1.000000 setlinewidth
+137 217 lineto
+1.000000 setlinewidth
+141 237 lineto
+1.000000 setlinewidth
+145 252 lineto
+1.000000 setlinewidth
+148 271 lineto
+1.000000 setlinewidth
+152 293 lineto
+1.000000 setlinewidth
+156 306 lineto
+1.000000 setlinewidth
+160 317 lineto
+1.000000 setlinewidth
+164 325 lineto
+1.000000 setlinewidth
+168 332 lineto
+1.000000 setlinewidth
+176 342 lineto
+1.000000 setlinewidth
+180 346 lineto
+1.000000 setlinewidth
+188 352 lineto
+1.000000 setlinewidth
+191 355 lineto
+1.000000 setlinewidth
+199 359 lineto
+1.000000 setlinewidth
+203 362 lineto
+1.000000 setlinewidth
+219 370 lineto
+1.000000 setlinewidth
+223 371 lineto
+1.000000 setlinewidth
+227 373 lineto
+1.000000 setlinewidth
+230 375 lineto
+1.000000 setlinewidth
+250 385 lineto
+1.000000 setlinewidth
+254 386 lineto
+1.000000 setlinewidth
+266 392 lineto
+1.000000 setlinewidth
+269 394 lineto
+1.000000 setlinewidth
+285 402 lineto
+1.000000 setlinewidth
+289 403 lineto
+1.000000 setlinewidth
+305 411 lineto
+1.000000 setlinewidth
+308 413 lineto
+1.000000 setlinewidth
+328 423 lineto
+1.000000 setlinewidth
+332 424 lineto
+1.000000 setlinewidth
+344 430 lineto
+1.000000 setlinewidth
+347 432 lineto
+1.000000 setlinewidth
+371 444 lineto
+1.000000 setlinewidth
+375 445 lineto
+1.000000 setlinewidth
+383 449 lineto
+1.000000 setlinewidth
+386 451 lineto
+1.000000 setlinewidth
+410 463 lineto
+1.000000 setlinewidth
+414 464 lineto
+1.000000 setlinewidth
+422 468 lineto
+1.000000 setlinewidth
+425 470 lineto
+1.000000 setlinewidth
+445 480 lineto
+1.000000 setlinewidth
+449 481 lineto
+1.000000 setlinewidth
+461 487 lineto
+1.000000 setlinewidth
+464 489 lineto
+1.000000 setlinewidth
+476 495 lineto
+1.000000 setlinewidth
+480 496 lineto
+1.000000 setlinewidth
+500 506 lineto
+1.000000 setlinewidth
+503 508 lineto
+1.000000 setlinewidth
+507 509 lineto
+1.000000 setlinewidth
+531 521 lineto
+1.000000 setlinewidth
+535 522 lineto
+1.000000 setlinewidth
+539 524 lineto
+1.000000 setlinewidth
+542 526 lineto
+1.000000 setlinewidth
+554 532 lineto
+1.000000 setlinewidth
+558 533 lineto
+1.000000 setlinewidth
+stroke
+showpage
+%%EOF

@@ -1,0 +1,25 @@
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.param L=0.13u W=10u Ccomp=40f
+Vdd vdd 0 1.2
+Vbias1 vbias1 0 0.25
+Vbias2 vbias2 0 0.25
+Vinp vinp 0 0.6 ac 1
+Vinn vinn 0 0.6 ac 0
+xpm1 outp outp vdd vdd sg13_lv_pmos w={W} l={L}
+xpm2 outn outp vdd vdd sg13_lv_pmos w={W} l={L}
+x1 outp vinp tail 0 sg13_lv_nmos w={W} l={L}
+x2 outn vinn tail 0 sg13_lv_nmos w={W} l={L}
+xtail tail vbias1 0 0 sg13_lv_nmos w={W} l={L}
+xsfp sf_out outn vdd vdd sg13_lv_pmos w={W} l={L}
+xload sf_out vbias2 0 0 sg13_lv_nmos w={W} l={L}
+cc outn sf_out {Ccomp}
+cl sf_out 0 10p
+.control
+foreach cap_val 10f 20f 40f 80f 100f 150f 200f
+  alter cc $cap_val
+  op
+  ac dec 100 1 10e9
+end
+plot db(ac1.v(sf_out)) db(ac2.v(sf_out)) db(ac3.v(sf_out)) db(ac4.v(sf_out)) db(ac5.v(sf_out)) db(ac6.v(sf_out)) db(ac7.v(sf_out))
+.endc
+.end

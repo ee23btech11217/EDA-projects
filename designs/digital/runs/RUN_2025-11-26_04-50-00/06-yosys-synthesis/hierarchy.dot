@@ -1,0 +1,25 @@
+digraph "shift_reg" {
+label="shift_reg";
+rankdir="LR";
+remincross=true;
+n3 [ shape=diamond, label="sr_reg", color="black", fontcolor="black"];
+n4 [ shape=octagon, label="sr_out", color="black", fontcolor="black"];
+n5 [ shape=octagon, label="D_in", color="black", fontcolor="black"];
+n6 [ shape=octagon, label="clk", color="black", fontcolor="black"];
+n7 [ shape=octagon, label="nreset", color="black", fontcolor="black"];
+c10 [ shape=record, label="{{<p8> A}|$2\n$logic_not|{<p9> Y}}",  ];
+x1 [ shape=record, style=rounded, label="<s1> 22:0 - 23:1 |<s0> 0:0 - 0:0 ", color="black", fontcolor="black" ];
+p0 [shape=box, style=rounded, label="PROC $1\n/foss/designs/digital/shift.v:34.5-44.8", ];
+x2 [ shape=record, style=rounded, label="<s0> 23:23 - 0:0 ", color="black", fontcolor="black" ];
+c10:p9:e -> p0:w [color="black", fontcolor="black", label=""];
+p0:e -> n3:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n3:e -> p0:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n3:e -> x1:s1:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+n3:e -> x2:s0:w [color="black", fontcolor="black", label=""];
+x2:e -> n4:w [color="black", fontcolor="black", label=""];
+n5:e -> x1:s0:w [color="black", fontcolor="black", label=""];
+n6:e -> p0:w [color="black", fontcolor="black", label=""];
+n7:e -> c10:p8:w [color="black", fontcolor="black", label=""];
+n7:e -> p0:w [color="black", fontcolor="black", label=""];
+x1:e -> p0:w [color="black", fontcolor="black", style="setlinewidth(3)", label=""];
+}

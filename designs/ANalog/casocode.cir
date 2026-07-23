@@ -1,0 +1,31 @@
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.param L=0.13u W=10u
+Vdd vdd 0 1.2
+Vbias1 vbias1 0 0.25
+Vbias2 vbias2 0 0.25
+Vbias_casc vbias_casc 0 0.4
+Vinp vinp 0 0.6 ac 1
+Vinn vinn 0 0.6 ac 0
+xpm1 outp outp vdd vdd sg13_lv_pmos w={W} l={L}
+xpm2 outn outp vdd vdd sg13_lv_pmos w={W} l={L}
+x1 outp vinp tail 0 sg13_lv_nmos w={W} l={L}
+x2 outn vinn tail 0 sg13_lv_nmos w={W} l={L}
+xtail tail vbias1 0 0 sg13_lv_nmos w={W} l={L}
+
+* Second stage with cascode
+xsfp sf_mid outn vdd vdd sg13_lv_pmos w={W} l={L}
+xsfp_casc sf_out vbias_casc sf_mid 0 sg13_lv_nmos w={W} l={L}
+xload sf_out vbias2 0 0 sg13_lv_nmos w={W} l={L}
+
+cc outn sf_out 20f
+cl sf_out 0 10p
+.control
+op
+ac dec 100 1 10e9
+let gain_db = db(v(sf_out))
+let gain_dc = gain_db[0]
+print gain_dc 
+plot db(v(sf_out))
+meas ac ugb when vdb(sf_out)=0
+.endc
+.end

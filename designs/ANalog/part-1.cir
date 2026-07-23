@@ -1,0 +1,90 @@
+.lib /foss/pdks/ihp-sg13g2/libs.tech/ngspice/models/cornerMOSlv.lib mos_tt
+.param L=0.4u W=10u Ccomp=1f Wp=10u Lp=0.13u
+.param Rbias_val=57.3k 
+
+Vdd vdd 0 1.2
+
+Rbias vdd nbias {Rbias_val}
+xbias nbias nbias 0 0 sg13_lv_nmos w={W} l={L}
+
+Vinp vinp 0 DC 0.6
+Vinn vinn 0 DC 0.6
+
+xpm1 outp outp vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+xpm2 outn outp vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+
+x1 outp vinp tail 0 sg13_lv_nmos w={W} l={L}
+x2 outn vinn tail 0 sg13_lv_nmos w={W} l={L}
+xtail tail nbias 0 0 sg13_lv_nmos w={W} l={L}
+
+xsfp sf_out outn vdd vdd sg13_lv_pmos w={Wp} l={Lp}
+xload sf_out nbias 0 0 sg13_lv_nmos w={W} l={L}
+
+cc outn sf_out {Ccomp}
+cl sf_out 0 10p
+
+.control
+op
+print @vdd[p]
+set ac_start=1
+set ac_stop=10G
+set points_dec=100
+
+echo " "
+echo "--- Differential Mode ---"
+
+alter @vinp[acmag]=0.5
+alter @vinp[acphase]=0
+alter @vinn[acmag]=0.5
+alter @vinn[acphase]=180
+alter @vdd[acmag]=0
+
+ac dec $points_dec $ac_start $ac_stop
+
+set diff_plot=$curplot
+
+let ad_mag=vdb(sf_out)
+let ad_phase=(180/pi)*cph(v(sf_out))
+
+plot ad_mag title 'Bode Magnitude (dB)'
+plot ad_phase title 'Bode Phase (deg)'
+
+meas ac dc_gain MAX ad_mag
+meas ac ugb WHEN ad_mag=0
+meas ac pm_phase FIND ad_phase WHEN ad_mag=0
+
+let pm=pm_phase
+print dc_gain ugb pm
+
+echo " "
+echo "--- CMRR Analysis ---"
+
+alter @vinp[acmag]=1.0
+alter @vinp[acphase]=0
+alter @vinn[acmag]=1.0
+alter @vinn[acphase]=0
+alter @vdd[acmag]=0
+
+ac dec $points_dec $ac_start $ac_stop
+
+let acm_mag=vdb(sf_out)
+let cmrr={$diff_plot}.ad_mag - acm_mag
+
+plot cmrr title 'CMRR (dB)' ylabel 'Rejection (dB)'
+
+echo " "
+echo "--- PSRR Analysis ---"
+
+alter @vinp[acmag]=0
+alter @vinn[acmag]=0
+alter @vdd[acmag]=1.0
+
+ac dec $points_dec $ac_start $ac_stop
+
+let asupply_mag=vdb(sf_out)
+let psrr={$diff_plot}.ad_mag - asupply_mag
+
+plot psrr title 'PSRR (dB)' ylabel 'Rejection (dB)'
+
+.endc
+.end

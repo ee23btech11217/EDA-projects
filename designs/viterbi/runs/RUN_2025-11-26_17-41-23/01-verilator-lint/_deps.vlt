@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/foss/designs/viterbi/runs/RUN_2025-11-26_17-41-23/tmp/26f95f40f4284859b972464b1acd2272.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/foss/designs/viterbi/runs/RUN_2025-11-26_17-41-23/tmp/26f95f40f4284859b972464b1acd2272.bb.v"

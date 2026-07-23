@@ -1,0 +1,116 @@
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN shift_reg ;
+UNITS DISTANCE MICRONS 1000 ;
+DIEAREA ( 0 0 ) ( 50745 61465 ) ;
+ROW ROW_0 unithd 5520 10880 N DO 86 BY 1 STEP 460 0 ;
+ROW ROW_1 unithd 5520 13600 FS DO 86 BY 1 STEP 460 0 ;
+ROW ROW_2 unithd 5520 16320 N DO 86 BY 1 STEP 460 0 ;
+ROW ROW_3 unithd 5520 19040 FS DO 86 BY 1 STEP 460 0 ;
+ROW ROW_4 unithd 5520 21760 N DO 86 BY 1 STEP 460 0 ;
+ROW ROW_5 unithd 5520 24480 FS DO 86 BY 1 STEP 460 0 ;
+ROW ROW_6 unithd 5520 27200 N DO 86 BY 1 STEP 460 0 ;
+ROW ROW_7 unithd 5520 29920 FS DO 86 BY 1 STEP 460 0 ;
+ROW ROW_8 unithd 5520 32640 N DO 86 BY 1 STEP 460 0 ;
+ROW ROW_9 unithd 5520 35360 FS DO 86 BY 1 STEP 460 0 ;
+ROW ROW_10 unithd 5520 38080 N DO 86 BY 1 STEP 460 0 ;
+ROW ROW_11 unithd 5520 40800 FS DO 86 BY 1 STEP 460 0 ;
+ROW ROW_12 unithd 5520 43520 N DO 86 BY 1 STEP 460 0 ;
+ROW ROW_13 unithd 5520 46240 FS DO 86 BY 1 STEP 460 0 ;
+TRACKS X 230 DO 110 STEP 460 LAYER li1 ;
+TRACKS Y 170 DO 181 STEP 340 LAYER li1 ;
+TRACKS X 170 DO 149 STEP 340 LAYER met1 ;
+TRACKS Y 170 DO 181 STEP 340 LAYER met1 ;
+TRACKS X 230 DO 110 STEP 460 LAYER met2 ;
+TRACKS Y 230 DO 133 STEP 460 LAYER met2 ;
+TRACKS X 340 DO 74 STEP 680 LAYER met3 ;
+TRACKS Y 340 DO 90 STEP 680 LAYER met3 ;
+TRACKS X 460 DO 55 STEP 920 LAYER met4 ;
+TRACKS Y 460 DO 67 STEP 920 LAYER met4 ;
+TRACKS X 1700 DO 15 STEP 3400 LAYER met5 ;
+TRACKS Y 1700 DO 18 STEP 3400 LAYER met5 ;
+COMPONENTS 24 ;
+    - _00_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _01_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _02_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _03_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _04_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _05_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _06_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _07_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _08_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _09_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _10_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _11_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _12_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _13_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _14_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _15_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _16_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _17_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _18_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _19_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _20_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _21_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _22_ sky130_fd_sc_hd__dfrtp_2 ;
+    - _23_ sky130_fd_sc_hd__dfrtp_2 ;
+END COMPONENTS
+PINS 4 ;
+    - D_in + NET D_in + DIRECTION INPUT + USE SIGNAL ;
+    - clk + NET clk + DIRECTION INPUT + USE SIGNAL ;
+    - nreset + NET nreset + DIRECTION INPUT + USE SIGNAL ;
+    - sr_out + NET sr_out + DIRECTION OUTPUT + USE SIGNAL ;
+END PINS
+SPECIALNETS 2 ;
+    - VGND ( _23_ VNB ) ( _22_ VNB ) ( _21_ VNB ) ( _20_ VNB ) ( _19_ VNB ) ( _18_ VNB ) ( _17_ VNB )
+      ( _16_ VNB ) ( _15_ VNB ) ( _14_ VNB ) ( _13_ VNB ) ( _12_ VNB ) ( _11_ VNB ) ( _10_ VNB ) ( _09_ VNB )
+      ( _08_ VNB ) ( _07_ VNB ) ( _06_ VNB ) ( _05_ VNB ) ( _04_ VNB ) ( _03_ VNB ) ( _02_ VNB ) ( _01_ VNB )
+      ( _00_ VNB ) ( _23_ VGND ) ( _22_ VGND ) ( _21_ VGND ) ( _20_ VGND ) ( _19_ VGND ) ( _18_ VGND ) ( _17_ VGND )
+      ( _16_ VGND ) ( _15_ VGND ) ( _14_ VGND ) ( _13_ VGND ) ( _12_ VGND ) ( _11_ VGND ) ( _10_ VGND ) ( _09_ VGND )
+      ( _08_ VGND ) ( _07_ VGND ) ( _06_ VGND ) ( _05_ VGND ) ( _04_ VGND ) ( _03_ VGND ) ( _02_ VGND ) ( _01_ VGND )
+      ( _00_ VGND ) + USE GROUND ;
+    - VPWR ( _23_ VPB ) ( _22_ VPB ) ( _21_ VPB ) ( _20_ VPB ) ( _19_ VPB ) ( _18_ VPB ) ( _17_ VPB )
+      ( _16_ VPB ) ( _15_ VPB ) ( _14_ VPB ) ( _13_ VPB ) ( _12_ VPB ) ( _11_ VPB ) ( _10_ VPB ) ( _09_ VPB )
+      ( _08_ VPB ) ( _07_ VPB ) ( _06_ VPB ) ( _05_ VPB ) ( _04_ VPB ) ( _03_ VPB ) ( _02_ VPB ) ( _01_ VPB )
+      ( _00_ VPB ) ( _23_ VPWR ) ( _22_ VPWR ) ( _21_ VPWR ) ( _20_ VPWR ) ( _19_ VPWR ) ( _18_ VPWR ) ( _17_ VPWR )
+      ( _16_ VPWR ) ( _15_ VPWR ) ( _14_ VPWR ) ( _13_ VPWR ) ( _12_ VPWR ) ( _11_ VPWR ) ( _10_ VPWR ) ( _09_ VPWR )
+      ( _08_ VPWR ) ( _07_ VPWR ) ( _06_ VPWR ) ( _05_ VPWR ) ( _04_ VPWR ) ( _03_ VPWR ) ( _02_ VPWR ) ( _01_ VPWR )
+      ( _00_ VPWR ) + USE POWER ;
+END SPECIALNETS
+NETS 27 ;
+    - D_in ( PIN D_in ) ( _09_ D ) + USE SIGNAL ;
+    - clk ( PIN clk ) ( _23_ CLK ) ( _22_ CLK ) ( _21_ CLK ) ( _20_ CLK ) ( _19_ CLK ) ( _18_ CLK )
+      ( _17_ CLK ) ( _16_ CLK ) ( _15_ CLK ) ( _14_ CLK ) ( _13_ CLK ) ( _12_ CLK ) ( _11_ CLK ) ( _10_ CLK )
+      ( _09_ CLK ) ( _08_ CLK ) ( _07_ CLK ) ( _06_ CLK ) ( _05_ CLK ) ( _04_ CLK ) ( _03_ CLK ) ( _02_ CLK )
+      ( _01_ CLK ) ( _00_ CLK ) + USE SIGNAL ;
+    - nreset ( PIN nreset ) ( _23_ RESET_B ) ( _22_ RESET_B ) ( _21_ RESET_B ) ( _20_ RESET_B ) ( _19_ RESET_B ) ( _18_ RESET_B )
+      ( _17_ RESET_B ) ( _16_ RESET_B ) ( _15_ RESET_B ) ( _14_ RESET_B ) ( _13_ RESET_B ) ( _12_ RESET_B ) ( _11_ RESET_B ) ( _10_ RESET_B )
+      ( _09_ RESET_B ) ( _08_ RESET_B ) ( _07_ RESET_B ) ( _06_ RESET_B ) ( _05_ RESET_B ) ( _04_ RESET_B ) ( _03_ RESET_B ) ( _02_ RESET_B )
+      ( _01_ RESET_B ) ( _00_ RESET_B ) + USE SIGNAL ;
+    - sr_out ( PIN sr_out ) ( _08_ Q ) + USE SIGNAL ;
+    - sr_reg\[0\] ( _10_ D ) ( _09_ Q ) + USE SIGNAL ;
+    - sr_reg\[10\] ( _20_ D ) ( _19_ Q ) + USE SIGNAL ;
+    - sr_reg\[11\] ( _21_ D ) ( _20_ Q ) + USE SIGNAL ;
+    - sr_reg\[12\] ( _22_ D ) ( _21_ Q ) + USE SIGNAL ;
+    - sr_reg\[13\] ( _23_ D ) ( _22_ Q ) + USE SIGNAL ;
+    - sr_reg\[14\] ( _23_ Q ) ( _00_ D ) + USE SIGNAL ;
+    - sr_reg\[15\] ( _01_ D ) ( _00_ Q ) + USE SIGNAL ;
+    - sr_reg\[16\] ( _02_ D ) ( _01_ Q ) + USE SIGNAL ;
+    - sr_reg\[17\] ( _03_ D ) ( _02_ Q ) + USE SIGNAL ;
+    - sr_reg\[18\] ( _04_ D ) ( _03_ Q ) + USE SIGNAL ;
+    - sr_reg\[19\] ( _05_ D ) ( _04_ Q ) + USE SIGNAL ;
+    - sr_reg\[1\] ( _11_ D ) ( _10_ Q ) + USE SIGNAL ;
+    - sr_reg\[20\] ( _06_ D ) ( _05_ Q ) + USE SIGNAL ;
+    - sr_reg\[21\] ( _07_ D ) ( _06_ Q ) + USE SIGNAL ;
+    - sr_reg\[22\] ( _08_ D ) ( _07_ Q ) + USE SIGNAL ;
+    - sr_reg\[2\] ( _12_ D ) ( _11_ Q ) + USE SIGNAL ;
+    - sr_reg\[3\] ( _13_ D ) ( _12_ Q ) + USE SIGNAL ;
+    - sr_reg\[4\] ( _14_ D ) ( _13_ Q ) + USE SIGNAL ;
+    - sr_reg\[5\] ( _15_ D ) ( _14_ Q ) + USE SIGNAL ;
+    - sr_reg\[6\] ( _16_ D ) ( _15_ Q ) + USE SIGNAL ;
+    - sr_reg\[7\] ( _17_ D ) ( _16_ Q ) + USE SIGNAL ;
+    - sr_reg\[8\] ( _18_ D ) ( _17_ Q ) + USE SIGNAL ;
+    - sr_reg\[9\] ( _19_ D ) ( _18_ Q ) + USE SIGNAL ;
+END NETS
+END DESIGN

@@ -1,0 +1,41 @@
+Reading technology LEF file at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__max.tlef'…
+[INFO ODB-0227] LEF file: /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__max.tlef, created 14 layers, 25 vias
+Reading cell LEF file at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef'…
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef at line 2.
+
+[INFO ODB-0227] LEF file: /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef, created 437 library cells
+Reading cell LEF file at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef'…
+[WARNING ODB-0220] WARNING (LEFPARS-2008): NOWIREEXTENSIONATPIN statement is obsolete in version 5.6 or later.
+The NOWIREEXTENSIONATPIN statement will be ignored. See file /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef at line 2.
+
+[INFO ODB-0227] LEF file: /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef, created 8 library cells
+[INFO ODB-0127] Reading DEF file: /foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/52-odb-cellfrequencytables/bVITERBI_322.def
+[INFO ODB-0128] Design: bVITERBI_322
+[INFO ODB-0130]     Created 12 pins.
+[INFO ODB-0131]     Created 14758 components and 67701 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 57072 connections.
+[INFO ODB-0133]     Created 3042 nets and 10579 connections.
+[INFO ODB-0134] Finished DEF file: /foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/52-odb-cellfrequencytables/bVITERBI_322.def
+Using RCX ruleset '/foss/pdks/sky130A/libs.tech/openlane/rules.openrcx.sky130A.max.calibre'…
+[INFO RCX-0431] Defined process_corner CURRENT_CORNER with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner CURRENT_CORNER
+[INFO RCX-0435] Reading extraction model file /foss/pdks/sky130A/libs.tech/openlane/rules.openrcx.sky130A.max.calibre ...
+[INFO RCX-0436] RC segment generation bVITERBI_322 (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 16031 rc segments
+[INFO RCX-0439] Coupling Cap extraction bVITERBI_322 ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 50% of 23141 wires extracted
+[INFO RCX-0442] 100% of 23141 wires extracted
+[INFO RCX-0045] Extract 3042 nets, 19073 rsegs, 19073 caps, 28299 ccs
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                             10689   36925.41
+  Tap cell                                980    1226.18
+  Antenna cell                              4      10.01
+  Standard cell                          3085   29943.72
+  Total                                 14758   68105.32
+Writing extracted parasitics to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/53-openroad-rcx/max/bVITERBI_322.max.spef'…
+[INFO RCX-0443] 3042 nets finished

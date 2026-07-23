@@ -1,0 +1,85 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/27-openroad-globalplacement/bVITERBI_322.odb'…
+Reading design constraints file at '/usr/local/lib/python3.12/dist-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clock…
+[INFO] Setting output delay to: 2.0
+[INFO] Setting input delay to: 2.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
+[INFO] Setting RC values…
+[INFO RSZ-0027] Inserted 5 input buffers.
+[INFO RSZ-0028] Inserted 3 output buffers.
+[INFO RSZ-0058] Using max wire length 6335um.
+Iteration | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------
+        0 |       0 |       0 |             0 |      2512
+      100 |      87 |       5 |             4 |      2412
+      200 |     182 |       5 |             4 |      2312
+      300 |     278 |       5 |             4 |      2212
+      400 |     374 |       6 |             5 |      2112
+      500 |     475 |       9 |             8 |      2012
+      600 |     573 |      11 |            10 |      1912
+      700 |     665 |      11 |            10 |      1812
+      800 |     764 |      11 |            10 |      1712
+      900 |     856 |      17 |            15 |      1612
+     1000 |     936 |      22 |            19 |      1512
+     1100 |    1024 |      29 |            26 |      1412
+     1200 |    1111 |      34 |            31 |      1312
+     1300 |    1178 |      34 |            31 |      1212
+     1400 |    1264 |      34 |            31 |      1112
+     1500 |    1354 |      39 |            36 |      1012
+     1600 |    1461 |      52 |            42 |       912
+     1700 |    1621 |     124 |            64 |       812
+     1800 |    1701 |     144 |            65 |       712
+     1900 |    1828 |     191 |            73 |       612
+     2000 |    1927 |     191 |            73 |       512
+     2100 |    2015 |     191 |            73 |       412
+     2200 |    2062 |     192 |           118 |       312
+     2300 |    2062 |     192 |           218 |       212
+     2400 |    2062 |     192 |           318 |       112
+     2500 |    2065 |     192 |           414 |        12
+    final |    2112 |     238 |           415 |         0
+---------------------------------------------------------
+[INFO RSZ-0034] Found 348 slew violations.
+[INFO RSZ-0035] Found 69 fanout violations.
+[INFO RSZ-0038] Inserted 238 buffers in 415 nets.
+[INFO RSZ-0039] Resized 2112 instances.
+[INFO RSZ-0042] Inserted 1 tie sky130_fd_sc_hd__conb_1 instances.
+Placement Analysis
+---------------------------------
+total displacement       7470.8 u
+average displacement        1.9 u
+max displacement            9.7 u
+original HPWL           62815.7 u
+legalized HPWL          69691.4 u
+delta HPWL                   11 %
+
+[INFO DPL-0020] Mirrored 1093 instances
+[INFO DPL-0021] HPWL before           69691.4 u
+[INFO DPL-0022] HPWL after            68034.4 u
+[INFO DPL-0023] HPWL delta               -2.4 %
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                               192     720.69
+  Tap cell                                980    1226.18
+  Buffer                                    4      15.01
+  Timing Repair Buffer                    246    1488.93
+  Inverter                                429    1610.29
+  Sequential cell                         340    8638.28
+  Multi-Input combinational cell         1724   14032.21
+  Total                                  3915   27731.60
+Writing OpenROAD database to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/31-openroad-repairdesignpostgpl/bVITERBI_322.odb'…
+Writing netlist to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/31-openroad-repairdesignpostgpl/bVITERBI_322.nl.v'…
+Writing powered netlist to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/31-openroad-repairdesignpostgpl/bVITERBI_322.pnl.v'…
+Writing layout to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/31-openroad-repairdesignpostgpl/bVITERBI_322.def'…
+Writing timing constraints to '/foss/designs/viterbi/runs/RUN_2025-11-26_14-11-15/31-openroad-repairdesignpostgpl/bVITERBI_322.sdc'…

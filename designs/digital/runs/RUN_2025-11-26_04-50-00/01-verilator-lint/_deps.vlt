@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/foss/designs/digital/runs/RUN_2025-11-26_04-50-00/tmp/1c00a153f550484da18b5123c8e22b53.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/foss/designs/digital/runs/RUN_2025-11-26_04-50-00/tmp/1c00a153f550484da18b5123c8e22b53.bb.v"
